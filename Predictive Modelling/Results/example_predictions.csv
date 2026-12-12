@@ -1,0 +1,7 @@
+gender,SeniorCitizen,Dependents,tenure,PhoneService,MultipleLines,InternetService,Contract,MonthlyCharges,churn_probability,predicted_churn,risk_tier
+Female,1,No,68,Yes,Yes,Fiber optic,Month-to-month,90,0.12921009886940604,0,Low
+Male,0,No,70,Yes,Yes,Fiber optic,Month-to-month,104,0.1316195778963891,0,Low
+Male,0,Yes,34,Yes,No,DSL,Two year,84,0.15288205335972008,0,Low
+Female,0,No,51,Yes,Yes,DSL,Two year,107,0.24983302229385732,1,Medium
+Female,0,Yes,51,Yes,No,DSL,Month-to-month,70,0.08129404912586595,0,Low
+Female,0,Yes,69,Yes,Yes,Fiber optic,Month-to-month,104,0.08736583277548392,0,Low

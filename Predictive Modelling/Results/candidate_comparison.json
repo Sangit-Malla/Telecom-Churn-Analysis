@@ -1,0 +1,126 @@
+[
+  {
+    "scaling": "standard",
+    "layers": [
+      16
+    ],
+    "alpha": 0.001,
+    "validation_log_loss": 0.46745433359001665,
+    "validation_auc": 0.7924541583078168,
+    "validation_ap": 0.5774983501565021,
+    "best_epochs": [
+      21,
+      12,
+      9
+    ]
+  },
+  {
+    "scaling": "standard",
+    "layers": [
+      16
+    ],
+    "alpha": 0.01,
+    "validation_log_loss": 0.4673775578072862,
+    "validation_auc": 0.7925905395417591,
+    "validation_ap": 0.5771080946249283,
+    "best_epochs": [
+      26,
+      12,
+      9
+    ]
+  },
+  {
+    "scaling": "standard",
+    "layers": [
+      32,
+      16
+    ],
+    "alpha": 0.001,
+    "validation_log_loss": 0.46429596250579447,
+    "validation_auc": 0.7968535529511139,
+    "validation_ap": 0.5852659145598821,
+    "best_epochs": [
+      8,
+      10,
+      6
+    ]
+  },
+  {
+    "scaling": "standard",
+    "layers": [
+      32,
+      16
+    ],
+    "alpha": 0.01,
+    "validation_log_loss": 0.46422703599293413,
+    "validation_auc": 0.7969547390279099,
+    "validation_ap": 0.5853103942733859,
+    "best_epochs": [
+      8,
+      10,
+      6
+    ]
+  },
+  {
+    "scaling": "minmax",
+    "layers": [
+      16
+    ],
+    "alpha": 0.001,
+    "validation_log_loss": 0.4714803870799406,
+    "validation_auc": 0.7867041495090277,
+    "validation_ap": 0.568865123310211,
+    "best_epochs": [
+      35,
+      27,
+      22
+    ]
+  },
+  {
+    "scaling": "minmax",
+    "layers": [
+      16
+    ],
+    "alpha": 0.01,
+    "validation_log_loss": 0.4708219066490324,
+    "validation_auc": 0.7875444338858972,
+    "validation_ap": 0.5716274223311664,
+    "best_epochs": [
+      36,
+      49,
+      22
+    ]
+  },
+  {
+    "scaling": "minmax",
+    "layers": [
+      32,
+      16
+    ],
+    "alpha": 0.001,
+    "validation_log_loss": 0.47054074261463785,
+    "validation_auc": 0.7887014746770844,
+    "validation_ap": 0.5730377509904208,
+    "best_epochs": [
+      12,
+      12,
+      13
+    ]
+  },
+  {
+    "scaling": "minmax",
+    "layers": [
+      32,
+      16
+    ],
+    "alpha": 0.01,
+    "validation_log_loss": 0.47056765065617706,
+    "validation_auc": 0.7886618801252948,
+    "validation_ap": 0.5718321138193317,
+    "best_epochs": [
+      11,
+      11,
+      13
+    ]
+  }
+]

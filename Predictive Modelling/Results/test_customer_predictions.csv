@@ -1,0 +1,1349 @@
+clean_row_id,gender,SeniorCitizen,Dependents,tenure,PhoneService,MultipleLines,InternetService,Contract,MonthlyCharges,actual_churn,churn_probability,predicted_churn,risk_tier
+5,Female,1,No,68,Yes,Yes,Fiber optic,Month-to-month,90,1,0.12921009886940604,0,Low
+8,Male,0,No,70,Yes,Yes,Fiber optic,Month-to-month,104,1,0.1316195778963891,0,Low
+11,Male,0,Yes,34,Yes,No,DSL,Two year,84,0,0.15288205335972008,0,Low
+23,Female,0,No,51,Yes,Yes,DSL,Two year,107,0,0.24983302229385732,1,Medium
+33,Female,0,Yes,51,Yes,No,DSL,Month-to-month,70,0,0.08129404912586594,0,Low
+39,Female,0,Yes,69,Yes,Yes,Fiber optic,Month-to-month,104,1,0.08736583277548389,0,Low
+46,Female,1,No,7,Yes,No,DSL,Month-to-month,76,1,0.7282422433507657,1,High
+49,Male,0,No,22,Yes,Yes,DSL,Two year,55,1,0.159358768172131,0,Low
+50,Female,0,No,19,Yes,Yes,Fiber optic,Month-to-month,20,0,0.057651155822358295,0,Low
+53,Male,1,No,72,Yes,Yes,Fiber optic,Month-to-month,98,0,0.15917890183393843,0,Low
+56,Male,0,Yes,70,Yes,Yes,Fiber optic,One year,101,0,0.07538770760173204,0,Low
+59,Male,1,No,17,Yes,Yes,Fiber optic,Two year,102,0,0.6259446303012711,1,High
+65,Male,1,No,69,Yes,No,DSL,Month-to-month,20,0,0.034621305534303815,0,Low
+67,Male,0,Yes,67,No,No,DSL,Two year,51,0,0.03817689956763535,0,Low
+74,Female,0,No,35,Yes,No,DSL,Month-to-month,99,0,0.4025812877642984,1,Medium
+83,Male,0,No,48,Yes,No,DSL,Two year,20,0,0.02702175712871374,0,Low
+94,Female,0,No,70,No,Yes,Fiber optic,Month-to-month,45,0,0.04921470349859191,0,Low
+95,Female,0,No,27,Yes,Yes,DSL,One year,90,0,0.3759434053749233,1,Medium
+96,Male,1,No,13,Yes,No,DSL,Two year,95,1,0.6380601168264887,1,High
+97,Female,0,Yes,65,Yes,No,Fiber optic,Month-to-month,90,0,0.0707440414924122,0,Low
+98,Female,0,Yes,14,Yes,No,DSL,Month-to-month,70,0,0.296003845306982,1,Medium
+99,Female,0,Yes,17,Yes,No,DSL,Month-to-month,85,1,0.4008671498514827,1,Medium
+100,Female,0,No,31,Yes,Yes,Fiber optic,One year,21,0,0.046602514231185284,0,Low
+102,Female,0,No,3,Yes,Yes,Fiber optic,Two year,20,0,0.13578947684977752,0,Low
+108,Female,0,No,10,Yes,Yes,Fiber optic,Month-to-month,85,1,0.6322693049059104,1,High
+109,Female,0,No,52,Yes,No,DSL,One year,64,0,0.08144011145686221,0,Low
+118,Female,0,No,42,Yes,Yes,Fiber optic,One year,78,0,0.17452293168800617,1,Low
+119,Female,0,Yes,57,Yes,No,DSL,Month-to-month,65,0,0.06008039916339869,0,Low
+130,Male,0,Yes,21,Yes,No,DSL,Two year,104,1,0.4150537170995734,1,Medium
+140,Female,0,No,3,Yes,Yes,Fiber optic,Two year,99,1,0.7511661225644827,1,High
+142,Female,0,No,54,Yes,Yes,DSL,Two year,20,0,0.024091269071230006,0,Low
+144,Male,0,No,22,Yes,No,DSL,One year,60,0,0.19586497986219467,1,Medium
+147,Female,0,Yes,48,Yes,No,DSL,Month-to-month,20,0,0.029136809734418567,0,Low
+148,Male,0,Yes,34,Yes,No,DSL,Month-to-month,21,0,0.03977352296282732,0,Low
+153,Male,0,Yes,55,Yes,No,Fiber optic,Month-to-month,79,0,0.09769521066203857,0,Low
+154,Male,0,No,54,Yes,Yes,Fiber optic,Month-to-month,108,0,0.25849162219233257,1,Medium
+162,Female,0,Yes,67,No,No,DSL,One year,36,0,0.030543285190238228,0,Low
+163,Male,0,No,4,Yes,No,DSL,Two year,80,1,0.6515594027074189,1,High
+164,Male,0,No,13,No,No,Fiber optic,Month-to-month,46,1,0.3249170334523588,1,Medium
+166,Male,0,No,68,Yes,No,DSL,Month-to-month,101,0,0.14871469474373467,0,Low
+175,Male,1,Yes,72,Yes,No,Fiber optic,Month-to-month,104,0,0.1367565873916281,0,Low
+180,Female,0,No,11,Yes,Yes,Fiber optic,Month-to-month,79,0,0.5698188561568595,1,High
+183,Male,0,Yes,70,Yes,No,DSL,Month-to-month,25,0,0.018529132227078606,0,Low
+187,Female,0,No,41,Yes,Yes,DSL,Month-to-month,56,0,0.11646912120711067,0,Low
+190,Female,0,No,63,Yes,No,DSL,Two year,109,0,0.1438342285993423,0,Low
+193,Male,1,No,52,No,No,Fiber optic,Month-to-month,49,0,0.17802873321149057,1,Low
+194,Male,1,Yes,26,Yes,Yes,DSL,Two year,106,1,0.4702093400642173,1,High
+200,Male,0,Yes,61,Yes,Yes,Fiber optic,Two year,85,0,0.07472431412961707,0,Low
+201,Male,0,No,1,Yes,No,Fiber optic,Month-to-month,20,0,0.1920810268279076,1,Medium
+205,Male,0,No,9,Yes,No,Fiber optic,Month-to-month,68,0,0.5116700217455579,1,High
+207,Female,0,No,22,Yes,No,Fiber optic,One year,20,0,0.04517344881225921,0,Low
+219,Female,0,No,23,Yes,Yes,DSL,Two year,99,0,0.48189178678563155,1,High
+225,Female,0,No,49,Yes,No,DSL,Month-to-month,67,0,0.09586169778254594,0,Low
+228,Female,0,Yes,53,Yes,Yes,Fiber optic,Two year,61,0,0.04648424858338104,0,Low
+252,Female,0,No,20,Yes,No,DSL,Month-to-month,89,0,0.5066572109457156,1,High
+254,Male,0,Yes,2,Yes,Yes,Fiber optic,Two year,60,0,0.35012652661107363,1,Medium
+255,Male,0,Yes,41,Yes,Yes,Fiber optic,One year,60,0,0.07522620823003347,0,Low
+262,Male,0,No,19,Yes,Yes,Fiber optic,One year,62,0,0.21924486929344023,1,Medium
+264,Male,0,Yes,13,Yes,Yes,DSL,Two year,44,0,0.09910135975776076,0,Low
+269,Male,0,Yes,6,Yes,No,DSL,Two year,55,1,0.31314790918244056,1,Medium
+289,Male,0,Yes,71,Yes,No,DSL,One year,20,0,0.012863554987726523,0,Low
+291,Female,0,Yes,28,Yes,No,Fiber optic,Month-to-month,20,0,0.03398626483286724,0,Low
+292,Female,0,Yes,70,Yes,No,DSL,Month-to-month,115,0,0.11768137299664923,0,Low
+294,Female,0,Yes,16,Yes,No,Fiber optic,Two year,20,0,0.03082225737107101,0,Low
+297,Female,0,No,44,Yes,No,Fiber optic,Month-to-month,85,1,0.1919265636921764,1,Medium
+299,Male,0,No,4,Yes,Yes,Fiber optic,Month-to-month,57,0,0.46725685472215384,1,Medium
+300,Female,1,No,60,Yes,No,Fiber optic,Month-to-month,110,0,0.29004231338624,1,Medium
+302,Female,0,Yes,24,Yes,Yes,Fiber optic,Month-to-month,79,0,0.2700736499125645,1,Medium
+330,Female,0,No,4,No,Yes,Fiber optic,One year,34,1,0.4566736192868907,1,Medium
+332,Female,0,Yes,65,Yes,Yes,Fiber optic,Month-to-month,61,0,0.03938652066551939,0,Low
+353,Female,0,No,54,Yes,Yes,DSL,Month-to-month,107,1,0.26217129439309333,1,Medium
+354,Female,0,Yes,70,Yes,Yes,Fiber optic,Two year,80,0,0.04119386887856475,0,Low
+360,Female,0,Yes,27,Yes,No,DSL,Two year,74,0,0.16023381348557172,0,Low
+362,Female,1,No,2,Yes,No,Fiber optic,Month-to-month,94,1,0.8174299133214404,1,High
+367,Female,0,No,14,Yes,No,DSL,One year,54,0,0.24174783549747272,1,Medium
+384,Female,0,No,72,Yes,No,DSL,One year,113,0,0.114922688698557,0,Low
+386,Male,0,No,28,Yes,No,DSL,Month-to-month,61,0,0.18734094736466356,1,Medium
+387,Female,0,Yes,39,Yes,Yes,Fiber optic,Month-to-month,51,0,0.07825965044271367,0,Low
+392,Male,0,No,3,Yes,Yes,DSL,Two year,86,0,0.6898966202477276,1,High
+400,Female,0,No,5,Yes,No,DSL,Two year,54,1,0.4657457873440492,1,Medium
+414,Female,0,No,11,Yes,No,Fiber optic,Month-to-month,70,0,0.51421643108834,1,High
+415,Female,0,No,59,Yes,Yes,DSL,Month-to-month,109,0,0.22931632179246306,1,Medium
+416,Female,0,No,31,Yes,No,Fiber optic,Month-to-month,84,0,0.27831052406128604,1,Medium
+421,Male,0,No,1,Yes,Yes,Fiber optic,One year,21,0,0.18142749087646137,1,Low
+428,Male,1,No,68,No,No,DSL,Month-to-month,42,0,0.08992957253105194,0,Low
+430,Male,0,No,1,Yes,No,DSL,Month-to-month,79,1,0.6857502721945522,1,High
+431,Female,0,No,69,Yes,No,DSL,One year,96,0,0.0921411144286089,0,Low
+432,Male,0,No,60,Yes,Yes,Fiber optic,Two year,90,0,0.11859555040368482,0,Low
+433,Male,0,No,3,Yes,Yes,Fiber optic,Month-to-month,88,1,0.7448694839328289,1,High
+440,Female,0,Yes,1,Yes,Yes,Fiber optic,Month-to-month,60,1,0.4053274119856687,1,Medium
+444,Male,0,No,11,Yes,No,Fiber optic,Two year,61,0,0.35953276691749086,1,Medium
+450,Male,1,No,72,Yes,Yes,Fiber optic,Month-to-month,97,0,0.15640253118855707,0,Low
+455,Female,0,No,2,Yes,No,DSL,Month-to-month,19,0,0.22834392180433605,1,Medium
+466,Male,0,No,26,Yes,No,DSL,Month-to-month,19,0,0.05944647632570447,0,Low
+468,Female,0,No,72,Yes,No,DSL,Month-to-month,26,0,0.02213839801858283,0,Low
+473,Female,1,No,72,Yes,No,Fiber optic,Month-to-month,116,0,0.19406610137855326,1,Medium
+481,Male,0,Yes,39,Yes,Yes,Fiber optic,Month-to-month,60,0,0.10176205887326573,0,Low
+483,Male,0,No,34,Yes,No,DSL,Two year,116,0,0.4461782385981044,1,Medium
+486,Male,0,Yes,9,Yes,No,DSL,Month-to-month,20,0,0.13408532798498668,0,Low
+492,Male,0,No,30,Yes,No,DSL,Two year,90,0,0.30170178525055524,1,Medium
+494,Female,0,No,57,Yes,Yes,Fiber optic,Month-to-month,70,0,0.07471659865331644,0,Low
+502,Female,0,No,38,Yes,No,Fiber optic,Month-to-month,105,1,0.3685563589859379,1,Medium
+508,Male,1,No,1,Yes,Yes,Fiber optic,Month-to-month,74,1,0.7285361540223749,1,High
+512,Male,1,No,69,Yes,No,Fiber optic,Month-to-month,108,1,0.21713123983134852,1,Medium
+515,Female,0,No,25,Yes,Yes,Fiber optic,One year,95,0,0.41056355585288795,1,Medium
+519,Female,0,Yes,70,Yes,Yes,Fiber optic,Month-to-month,20,0,0.01434621723580611,0,Low
+520,Male,0,Yes,54,Yes,No,Fiber optic,One year,105,0,0.14768335264143564,0,Low
+523,Male,0,No,70,Yes,No,DSL,Two year,20,0,0.015438566494778835,0,Low
+529,Female,0,No,57,No,Yes,Fiber optic,Month-to-month,50,0,0.08311082212782872,0,Low
+540,Male,0,No,14,Yes,No,Fiber optic,One year,101,1,0.5724476889000109,1,High
+543,Female,0,Yes,8,Yes,Yes,Fiber optic,One year,20,0,0.0982635723190979,0,Low
+546,Female,0,Yes,13,Yes,Yes,Fiber optic,Two year,63,0,0.16775729545563847,0,Low
+548,Female,0,No,17,Yes,Yes,DSL,Two year,79,0,0.3509337059215385,1,Medium
+555,Male,1,No,41,Yes,Yes,Fiber optic,One year,84,1,0.32203354026677133,1,Medium
+558,Female,0,No,68,Yes,Yes,Fiber optic,Two year,25,0,0.01755178699943033,0,Low
+561,Male,0,Yes,41,Yes,No,Fiber optic,One year,20,0,0.022407789492361444,0,Low
+565,Female,1,No,50,Yes,No,DSL,Two year,25,0,0.04745246212079792,0,Low
+568,Female,0,No,71,Yes,Yes,Fiber optic,One year,82,0,0.057721703991413825,0,Low
+574,Female,0,No,2,Yes,No,DSL,Month-to-month,20,0,0.2356591964635191,1,Medium
+575,Female,0,No,12,Yes,No,DSL,Month-to-month,19,0,0.16367669568999438,0,Low
+576,Male,0,Yes,3,Yes,No,Fiber optic,Month-to-month,92,1,0.6590983335923345,1,High
+580,Female,1,No,26,Yes,Yes,Fiber optic,Month-to-month,86,0,0.48121747236470275,1,High
+581,Female,0,No,72,Yes,No,DSL,Two year,65,0,0.034424512537153874,0,Low
+584,Female,0,Yes,34,Yes,Yes,DSL,Two year,87,1,0.21853325386965242,1,Medium
+588,Female,0,No,8,Yes,No,Fiber optic,Month-to-month,66,0,0.511435583113094,1,High
+595,Male,0,No,4,Yes,No,Fiber optic,Month-to-month,70,0,0.586316236211197,1,High
+599,Female,0,No,1,Yes,Yes,Fiber optic,One year,55,1,0.4644677244794007,1,Medium
+602,Female,1,Yes,28,No,No,DSL,One year,39,0,0.18634351612353137,1,Medium
+603,Male,0,No,33,Yes,Yes,Fiber optic,Two year,91,0,0.2966814271380282,1,Medium
+606,Female,0,Yes,22,Yes,No,DSL,Month-to-month,70,1,0.24549183441777353,1,Medium
+607,Female,0,No,58,Yes,No,DSL,Two year,25,0,0.02339538890194214,0,Low
+608,Male,0,No,72,Yes,Yes,Fiber optic,One year,110,0,0.12019010909290477,0,Low
+609,Male,0,No,10,Yes,Yes,DSL,Two year,54,0,0.35516398040601665,1,Medium
+611,Female,0,No,2,Yes,No,DSL,Month-to-month,71,1,0.6780476727361698,1,High
+618,Male,0,Yes,16,Yes,No,DSL,Two year,69,0,0.17794393585014515,1,Low
+621,Female,0,No,31,Yes,Yes,Fiber optic,Month-to-month,76,0,0.23975381585171393,1,Medium
+626,Female,0,No,31,Yes,Yes,DSL,Month-to-month,65,1,0.19875126215261496,1,Medium
+627,Male,0,No,2,No,Yes,DSL,Two year,40,1,0.5150603623021374,1,High
+633,Female,0,Yes,14,Yes,Yes,Fiber optic,One year,92,1,0.3669777964484712,1,Medium
+638,Female,0,Yes,70,Yes,No,Fiber optic,One year,20,0,0.010961215984701489,0,Low
+639,Female,0,Yes,26,Yes,Yes,DSL,Month-to-month,20,0,0.046390437209926604,0,Low
+648,Male,0,Yes,50,Yes,Yes,DSL,Month-to-month,103,0,0.2233505377875417,1,Medium
+654,Male,0,Yes,1,Yes,No,DSL,Month-to-month,75,0,0.5829016111588019,1,High
+656,Female,0,Yes,50,Yes,No,DSL,Month-to-month,80,0,0.10971105380140266,0,Low
+657,Male,0,Yes,44,Yes,No,DSL,Month-to-month,20,0,0.03075394572864344,0,Low
+662,Female,0,No,6,Yes,No,DSL,Month-to-month,110,1,0.807058730939302,1,High
+665,Male,0,Yes,72,No,No,DSL,One year,61,0,0.05412530442756231,0,Low
+666,Female,1,Yes,55,Yes,Yes,DSL,Two year,76,0,0.12058456243677053,0,Low
+673,Female,1,No,40,Yes,Yes,Fiber optic,Month-to-month,104,0,0.4700610471595758,1,High
+674,Female,0,No,1,Yes,No,Fiber optic,Month-to-month,95,1,0.780930949656064,1,High
+675,Female,1,No,27,Yes,No,DSL,Two year,75,1,0.37892910544429514,1,Medium
+686,Male,0,Yes,15,Yes,No,DSL,One year,75,0,0.23654365343684144,1,Medium
+690,Male,1,No,24,Yes,Yes,DSL,Two year,55,0,0.21007960429870468,1,Medium
+694,Male,0,No,52,Yes,Yes,DSL,Two year,63,0,0.08258388883015132,0,Low
+695,Female,0,No,17,Yes,Yes,Fiber optic,Month-to-month,94,1,0.46786341437179835,1,High
+721,Male,0,Yes,1,Yes,Yes,Fiber optic,Month-to-month,50,0,0.33874407205019397,1,Medium
+736,Female,0,No,1,Yes,Yes,DSL,Two year,45,0,0.38492415792479556,1,Medium
+742,Female,1,No,5,Yes,No,Fiber optic,One year,85,1,0.7585359004429022,1,High
+747,Female,0,No,16,Yes,Yes,Fiber optic,Month-to-month,88,1,0.4235313489075496,1,Medium
+758,Male,0,No,66,Yes,Yes,Fiber optic,Month-to-month,25,0,0.022903568759868067,0,Low
+770,Male,0,No,1,Yes,Yes,Fiber optic,One year,21,1,0.18142749087646137,1,Low
+774,Female,0,No,20,Yes,No,DSL,Month-to-month,44,0,0.1638946112648744,0,Low
+776,Male,0,No,7,No,No,DSL,One year,24,0,0.42601052930902467,1,Medium
+781,Female,0,No,3,Yes,Yes,DSL,Two year,79,1,0.636930826197989,1,High
+785,Female,0,No,11,Yes,No,DSL,Two year,20,0,0.15031126553438667,0,Low
+788,Male,0,No,6,Yes,Yes,Fiber optic,One year,19,0,0.14213158784488242,0,Low
+797,Male,0,No,70,Yes,Yes,DSL,Two year,101,0,0.11692316610716547,0,Low
+803,Female,0,Yes,23,Yes,Yes,Fiber optic,Two year,82,0,0.2428373055086719,1,Medium
+810,Female,0,No,3,Yes,Yes,Fiber optic,Month-to-month,20,0,0.15921610919319096,0,Low
+816,Female,0,No,3,No,Yes,DSL,Two year,35,1,0.4565633913920124,1,Medium
+818,Male,0,No,54,Yes,Yes,Fiber optic,Month-to-month,20,0,0.02674782695292636,0,Low
+822,Female,0,No,45,Yes,Yes,Fiber optic,One year,82,0,0.17415909655115605,1,Low
+824,Female,0,No,12,Yes,No,DSL,One year,54,0,0.45074896910300427,1,Medium
+826,Female,0,No,13,No,No,Fiber optic,Month-to-month,32,0,0.1991922735830569,1,Medium
+832,Male,0,Yes,9,Yes,Yes,Fiber optic,One year,20,0,0.09043138026336621,0,Low
+837,Female,0,No,56,Yes,No,DSL,One year,98,0,0.15998176947722367,0,Low
+845,Female,0,No,30,Yes,No,DSL,Month-to-month,85,1,0.344367060139466,1,Medium
+852,Female,0,No,36,Yes,No,DSL,One year,71,0,0.1721935664965337,1,Low
+864,Female,0,No,38,Yes,No,DSL,Two year,84,1,0.2110306124140651,1,Medium
+866,Female,0,Yes,56,Yes,Yes,Fiber optic,Two year,65,0,0.047316994190925554,0,Low
+868,Male,0,No,11,Yes,No,Fiber optic,Month-to-month,46,0,0.30098632506366313,1,Medium
+869,Female,0,Yes,59,Yes,No,DSL,One year,106,0,0.11468446531899255,0,Low
+872,Male,0,Yes,22,Yes,No,Fiber optic,Month-to-month,20,0,0.038495449720995834,0,Low
+873,Male,0,Yes,17,Yes,No,DSL,One year,45,0,0.09182768390719191,0,Low
+874,Male,0,No,50,No,No,Fiber optic,Month-to-month,44,0,0.1001100235027385,0,Low
+880,Female,0,No,4,Yes,No,Fiber optic,One year,92,1,0.7268705798263224,1,High
+884,Female,0,No,69,Yes,Yes,Fiber optic,Month-to-month,26,0,0.021668365989778327,0,Low
+887,Female,0,No,35,Yes,Yes,Fiber optic,Month-to-month,113,0,0.4506613126613506,1,Medium
+891,Female,0,Yes,17,Yes,Yes,Fiber optic,Month-to-month,56,1,0.15734262932087212,0,Low
+893,Male,0,Yes,5,Yes,Yes,Fiber optic,Month-to-month,21,0,0.11944966130277283,0,Low
+904,Male,0,No,1,Yes,Yes,DSL,Two year,51,0,0.4262422308801439,1,Medium
+908,Female,0,No,18,Yes,Yes,Fiber optic,Month-to-month,78,0,0.3218479516322091,1,Medium
+910,Female,1,No,55,Yes,Yes,DSL,One year,100,0,0.25672564358555994,1,Medium
+914,Female,0,No,46,Yes,No,Fiber optic,Month-to-month,69,0,0.10826791580160451,0,Low
+923,Female,0,No,65,Yes,Yes,Fiber optic,Month-to-month,55,0,0.04493775182011578,0,Low
+926,Male,1,No,1,Yes,No,DSL,Two year,89,1,0.7697638875856502,1,High
+927,Male,0,No,66,Yes,Yes,Fiber optic,Month-to-month,55,0,0.046161351304565605,0,Low
+931,Male,0,Yes,45,Yes,No,DSL,Month-to-month,110,0,0.2849103370089991,1,Medium
+943,Female,0,No,63,Yes,No,DSL,Month-to-month,59,0,0.053856808547930846,0,Low
+945,Male,0,No,62,Yes,No,DSL,Month-to-month,91,0,0.1453594349164562,0,Low
+946,Female,0,No,36,Yes,Yes,DSL,Two year,19,0,0.03851253632418475,0,Low
+950,Female,0,Yes,42,Yes,No,DSL,Month-to-month,92,0,0.24204880585241928,1,Medium
+954,Male,1,No,9,Yes,No,DSL,Month-to-month,84,1,0.7088239709498683,1,High
+962,Female,0,No,9,Yes,No,DSL,Two year,74,1,0.5799372905565864,1,High
+978,Male,0,Yes,17,Yes,No,DSL,Month-to-month,69,1,0.25652087345233826,1,Medium
+984,Male,1,No,1,Yes,No,DSL,Two year,75,0,0.7230171748086196,1,High
+986,Male,1,No,24,Yes,No,Fiber optic,Month-to-month,93,1,0.5701289174924963,1,High
+987,Male,0,No,14,No,Yes,Fiber optic,Month-to-month,51,1,0.3476645486486354,1,Medium
+988,Male,0,No,55,Yes,No,DSL,Two year,59,0,0.05830123054837787,0,Low
+998,Male,0,No,37,Yes,No,DSL,One year,94,0,0.2644279885983276,1,Medium
+1006,Male,0,No,50,Yes,Yes,DSL,One year,20,0,0.03172661692868581,0,Low
+1011,Male,0,Yes,52,Yes,No,Fiber optic,Month-to-month,26,0,0.02512368126141959,0,Low
+1024,Female,0,No,28,Yes,Yes,DSL,Two year,105,1,0.46035760177600066,1,Medium
+1025,Male,0,No,7,Yes,Yes,Fiber optic,Two year,94,0,0.723095119045348,1,High
+1038,Female,0,Yes,13,Yes,No,DSL,Month-to-month,20,0,0.06610575514995326,0,Low
+1043,Male,1,No,8,Yes,Yes,Fiber optic,Month-to-month,70,0,0.6639021385862081,1,High
+1048,Male,0,No,4,Yes,No,DSL,One year,56,0,0.530639635030503,1,High
+1054,Male,1,No,55,Yes,No,DSL,Two year,116,0,0.33770402215710565,1,Medium
+1060,Male,0,No,51,Yes,No,DSL,Two year,107,0,0.2462887323571041,1,Medium
+1072,Female,0,No,1,Yes,No,DSL,One year,26,0,0.3130050201891465,1,Medium
+1077,Male,0,No,65,Yes,Yes,Fiber optic,Month-to-month,94,0,0.12757819866451284,0,Low
+1079,Female,1,No,46,Yes,No,DSL,One year,69,0,0.2077999305949736,1,Medium
+1085,Female,0,No,5,Yes,No,Fiber optic,One year,69,0,0.5845703614571192,1,High
+1086,Male,0,Yes,53,Yes,Yes,Fiber optic,One year,63,0,0.051505178020229005,0,Low
+1095,Female,0,Yes,64,Yes,Yes,DSL,Two year,110,0,0.11068850361362155,0,Low
+1100,Female,1,No,2,Yes,Yes,DSL,Two year,80,1,0.7450754767600106,1,High
+1110,Female,0,Yes,72,Yes,No,DSL,One year,75,0,0.04001467911872143,0,Low
+1114,Male,0,No,69,Yes,No,Fiber optic,Month-to-month,85,0,0.08679215647967344,0,Low
+1118,Female,0,Yes,30,Yes,No,DSL,Two year,20,0,0.03101954140567485,0,Low
+1126,Male,0,Yes,7,Yes,Yes,DSL,Month-to-month,90,1,0.609913481213951,1,High
+1127,Male,0,No,70,No,No,DSL,One year,48,0,0.05629434108866371,0,Low
+1132,Male,1,No,17,Yes,No,DSL,Month-to-month,95,0,0.6148164318702397,1,High
+1138,Male,1,No,4,Yes,No,DSL,Month-to-month,75,1,0.7038365385875313,1,High
+1149,Male,1,No,2,Yes,No,DSL,One year,75,1,0.7055309437067508,1,High
+1153,Female,0,Yes,72,Yes,Yes,DSL,Month-to-month,109,0,0.10540152491062817,0,Low
+1154,Male,0,Yes,68,Yes,Yes,DSL,One year,63,0,0.04204395120138091,0,Low
+1157,Male,0,Yes,25,Yes,Yes,Fiber optic,Two year,60,0,0.11864173833698322,0,Low
+1158,Male,1,Yes,72,Yes,No,Fiber optic,One year,115,0,0.12595826566985993,0,Low
+1160,Male,1,Yes,1,Yes,No,DSL,Month-to-month,50,1,0.4742604743612788,1,High
+1162,Female,0,Yes,2,Yes,Yes,Fiber optic,Month-to-month,66,1,0.4512808271219814,1,Medium
+1166,Female,1,No,29,No,Yes,Fiber optic,Month-to-month,45,0,0.30519992760264036,1,Medium
+1171,Male,0,Yes,71,Yes,No,Fiber optic,Month-to-month,19,0,0.013473056930997963,0,Low
+1176,Male,0,Yes,71,Yes,No,Fiber optic,Month-to-month,109,0,0.1021061956723408,0,Low
+1177,Male,0,No,54,Yes,Yes,Fiber optic,One year,89,0,0.1540493321369467,0,Low
+1181,Female,1,No,70,Yes,No,DSL,Month-to-month,104,0,0.18133458961280238,1,Low
+1182,Female,1,No,72,Yes,Yes,DSL,Two year,107,0,0.1596174445953189,0,Low
+1187,Male,0,No,58,Yes,No,DSL,Month-to-month,99,0,0.20378782462649184,1,Medium
+1191,Male,0,No,41,Yes,Yes,Fiber optic,Month-to-month,20,0,0.036724697746852344,0,Low
+1205,Female,0,Yes,23,No,Yes,DSL,Month-to-month,35,0,0.1404523372257567,0,Low
+1206,Female,0,No,15,Yes,No,DSL,Month-to-month,99,1,0.6012291727521225,1,High
+1213,Male,0,No,4,Yes,Yes,Fiber optic,Month-to-month,54,1,0.4351612281698916,1,Medium
+1217,Male,0,Yes,70,Yes,No,Fiber optic,Month-to-month,90,0,0.07612041447968933,0,Low
+1220,Male,0,No,37,Yes,Yes,Fiber optic,One year,91,0,0.29531681215163635,1,Medium
+1224,Female,0,Yes,23,Yes,No,DSL,Month-to-month,49,0,0.11621243688497307,0,Low
+1225,Female,0,No,22,Yes,No,DSL,Month-to-month,79,1,0.4085478464534034,1,Medium
+1227,Female,0,No,25,Yes,No,DSL,Month-to-month,80,1,0.3465897818243781,1,Medium
+1231,Female,1,No,27,Yes,Yes,Fiber optic,Month-to-month,85,1,0.4668612640525855,1,Medium
+1233,Male,0,Yes,58,Yes,Yes,Fiber optic,Month-to-month,95,0,0.1326292886952408,0,Low
+1241,Male,0,Yes,70,Yes,Yes,DSL,Two year,117,0,0.10433966595830295,0,Low
+1242,Male,0,No,68,Yes,No,DSL,One year,108,0,0.1450805099796504,0,Low
+1243,Female,0,No,52,Yes,No,DSL,Two year,103,0,0.20347405371878055,1,Medium
+1250,Female,0,No,1,No,No,Fiber optic,One year,24,0,0.42478816893565563,1,Medium
+1253,Female,1,No,40,Yes,Yes,Fiber optic,One year,99,1,0.41778377528625654,1,Medium
+1254,Female,1,No,18,Yes,Yes,Fiber optic,Two year,85,0,0.47501324167268427,1,High
+1264,Male,0,No,2,Yes,No,DSL,One year,20,0,0.2500612574453547,1,Medium
+1275,Female,0,No,6,Yes,Yes,DSL,Two year,56,1,0.4243069510878925,1,Medium
+1290,Male,0,No,48,Yes,Yes,Fiber optic,One year,71,0,0.12640322435644386,0,Low
+1296,Female,1,No,63,Yes,Yes,Fiber optic,One year,90,0,0.15217822442825504,0,Low
+1306,Male,0,No,69,Yes,No,DSL,Month-to-month,107,0,0.15914717373710577,0,Low
+1307,Male,0,No,33,Yes,No,Fiber optic,Month-to-month,93,0,0.3288093196074614,1,Medium
+1310,Female,0,No,28,Yes,No,DSL,Month-to-month,56,0,0.16869755147915044,0,Low
+1314,Female,1,No,52,Yes,Yes,DSL,Two year,60,0,0.12172913159488502,0,Low
+1322,Female,0,No,53,Yes,No,DSL,Two year,93,0,0.142924008957399,0,Low
+1327,Male,0,No,9,Yes,Yes,Fiber optic,One year,74,0,0.5565055915331961,1,High
+1329,Female,0,No,13,Yes,No,DSL,Two year,79,1,0.43005351664118946,1,Medium
+1334,Female,0,Yes,23,Yes,No,DSL,Two year,26,0,0.04196639668714891,0,Low
+1335,Male,1,Yes,61,Yes,No,DSL,One year,99,0,0.15255158986393416,0,Low
+1340,Male,0,No,52,Yes,No,Fiber optic,Month-to-month,103,0,0.24452142836096635,1,Medium
+1344,Female,0,Yes,68,Yes,No,Fiber optic,Month-to-month,109,0,0.0981098763777849,0,Low
+1346,Female,0,No,55,Yes,No,DSL,Two year,66,0,0.06227747643821142,0,Low
+1347,Female,0,No,72,Yes,Yes,Fiber optic,Month-to-month,84,0,0.06400040546334054,0,Low
+1348,Female,0,No,6,No,Yes,Fiber optic,Month-to-month,45,0,0.4979899329916732,1,High
+1350,Male,0,Yes,61,Yes,Yes,DSL,Month-to-month,106,1,0.15966315600185985,0,Low
+1354,Male,1,No,58,Yes,No,DSL,Month-to-month,99,1,0.2814813240310109,1,Medium
+1358,Female,0,No,1,Yes,Yes,DSL,Two year,82,1,0.6725162689735854,1,High
+1371,Male,0,No,65,Yes,No,DSL,Two year,26,0,0.02005146044108484,0,Low
+1372,Female,0,No,45,Yes,Yes,Fiber optic,Month-to-month,100,0,0.28410403974668125,1,Medium
+1376,Female,0,No,64,Yes,Yes,DSL,One year,86,0,0.10358114951721575,0,Low
+1388,Female,0,Yes,69,No,No,DSL,Two year,44,0,0.028219642968405956,0,Low
+1392,Male,0,No,1,No,No,Fiber optic,Month-to-month,23,1,0.41538170446949185,1,Medium
+1393,Male,0,No,4,Yes,No,Fiber optic,Month-to-month,70,1,0.586316236211197,1,High
+1395,Male,0,No,7,Yes,Yes,Fiber optic,Month-to-month,70,0,0.5700137865380728,1,High
+1397,Male,0,Yes,72,Yes,No,DSL,Two year,20,0,0.010734307715250727,0,Low
+1400,Male,1,No,21,Yes,No,DSL,Two year,69,1,0.36894020213224205,1,Medium
+1407,Female,0,No,71,Yes,Yes,Fiber optic,One year,81,0,0.056583089136353105,0,Low
+1414,Male,1,No,21,Yes,Yes,Fiber optic,Month-to-month,20,0,0.08499963169657394,0,Low
+1415,Female,1,No,8,Yes,Yes,Fiber optic,Month-to-month,92,1,0.7761089235052717,1,High
+1419,Female,0,Yes,3,Yes,No,Fiber optic,Month-to-month,80,0,0.6037104814800666,1,High
+1427,Male,1,Yes,68,Yes,Yes,Fiber optic,Month-to-month,107,0,0.17022212297630404,1,Low
+1437,Female,1,Yes,40,Yes,No,DSL,Month-to-month,95,1,0.3711150525554779,1,Medium
+1438,Male,0,Yes,21,Yes,No,Fiber optic,Two year,78,1,0.1948608593378285,1,Medium
+1440,Male,0,Yes,59,Yes,Yes,Fiber optic,Month-to-month,111,0,0.17990986626997088,1,Low
+1442,Female,0,No,27,Yes,No,Fiber optic,Month-to-month,95,1,0.3902621180703183,1,Medium
+1447,Male,0,Yes,47,Yes,Yes,Fiber optic,One year,99,1,0.18952212092890167,1,Medium
+1451,Male,0,No,7,No,Yes,Fiber optic,Month-to-month,36,0,0.4357059097959924,1,Medium
+1461,Female,0,No,66,Yes,No,Fiber optic,Month-to-month,61,0,0.04158272653243219,0,Low
+1472,Female,0,No,1,Yes,No,Fiber optic,Month-to-month,74,1,0.6558952058736643,1,High
+1479,Male,0,No,20,Yes,No,DSL,Month-to-month,108,0,0.6058045136828406,1,High
+1484,Female,0,No,21,Yes,Yes,Fiber optic,Month-to-month,104,1,0.5158542871830836,1,High
+1487,Male,0,No,2,Yes,No,Fiber optic,Month-to-month,19,1,0.1793789939328114,1,Low
+1502,Male,0,Yes,40,Yes,Yes,Fiber optic,Month-to-month,110,0,0.36104808915741454,1,Medium
+1506,Female,0,No,24,Yes,No,DSL,Month-to-month,99,1,0.5395717822282378,1,High
+1508,Female,0,No,1,Yes,No,Fiber optic,Month-to-month,52,1,0.45024928276391146,1,Medium
+1513,Male,0,No,1,Yes,Yes,DSL,Month-to-month,70,1,0.6121830672927718,1,High
+1514,Male,0,No,42,Yes,No,DSL,Two year,80,0,0.1548072412266959,0,Low
+1517,Female,0,Yes,38,Yes,No,Fiber optic,Month-to-month,20,0,0.02759961616556055,0,Low
+1524,Male,0,No,40,Yes,Yes,Fiber optic,One year,90,0,0.26488158572526216,1,Medium
+1525,Male,0,Yes,23,Yes,No,Fiber optic,Month-to-month,20,0,0.037423059171863754,0,Low
+1534,Male,0,No,12,Yes,Yes,Fiber optic,Month-to-month,96,0,0.7299037824275691,1,High
+1537,Female,1,No,28,Yes,Yes,Fiber optic,Month-to-month,64,0,0.3068640599554453,1,Medium
+1538,Female,0,Yes,58,Yes,No,DSL,Month-to-month,20,0,0.020167536810025945,0,Low
+1541,Male,0,No,31,Yes,No,Fiber optic,Month-to-month,72,0,0.1972979983379585,1,Medium
+1542,Female,0,No,13,Yes,No,DSL,Two year,89,1,0.5172401545456978,1,High
+1549,Female,0,Yes,4,Yes,No,DSL,One year,21,0,0.14842262345611182,0,Low
+1551,Female,1,No,71,Yes,No,DSL,One year,100,0,0.14766467668955818,0,Low
+1555,Female,0,Yes,70,Yes,Yes,DSL,One year,114,1,0.11062280280427082,0,Low
+1558,Female,0,No,60,Yes,Yes,DSL,Month-to-month,105,0,0.20170341795254512,1,Medium
+1559,Male,0,No,51,Yes,No,DSL,Two year,90,0,0.15936697775235767,0,Low
+1573,Female,0,No,49,Yes,No,DSL,Two year,101,0,0.22033254102252167,1,Medium
+1583,Female,0,No,1,Yes,Yes,Fiber optic,One year,75,1,0.6225615490417581,1,High
+1585,Male,1,No,47,Yes,Yes,DSL,Two year,86,0,0.28131610783375033,1,Medium
+1586,Female,1,No,4,Yes,Yes,Fiber optic,One year,79,1,0.7175471240821495,1,High
+1593,Female,0,No,72,Yes,Yes,DSL,Two year,98,0,0.08982416033131184,0,Low
+1596,Male,0,Yes,64,Yes,No,DSL,One year,92,0,0.08642525893983129,0,Low
+1598,Male,0,No,64,Yes,Yes,Fiber optic,One year,89,0,0.1034912020180375,0,Low
+1604,Female,1,No,64,Yes,Yes,Fiber optic,Month-to-month,97,0,0.16980388306081493,0,Low
+1606,Male,0,No,1,Yes,Yes,Fiber optic,One year,20,0,0.17557356735305085,1,Low
+1617,Female,0,No,7,Yes,No,Fiber optic,Month-to-month,79,1,0.6406434802132484,1,High
+1620,Male,0,No,33,No,Yes,DSL,One year,39,0,0.1497342762852864,0,Low
+1621,Male,1,No,27,Yes,No,Fiber optic,Month-to-month,96,1,0.5571403300187924,1,High
+1627,Male,0,Yes,19,Yes,No,DSL,Two year,21,0,0.038841888165714884,0,Low
+1631,Male,0,No,61,Yes,Yes,DSL,Month-to-month,94,1,0.16553318835006103,0,Low
+1637,Male,1,No,36,Yes,Yes,Fiber optic,Month-to-month,85,1,0.40835132913478905,1,Medium
+1640,Male,0,Yes,68,Yes,No,DSL,Two year,105,0,0.08468660005647904,0,Low
+1647,Male,0,No,54,No,Yes,Fiber optic,Month-to-month,30,0,0.06605220745841389,0,Low
+1649,Male,0,No,71,Yes,No,Fiber optic,Month-to-month,109,0,0.13323442454421536,0,Low
+1656,Female,0,No,22,Yes,Yes,DSL,Two year,80,0,0.32843353841099193,1,Medium
+1664,Female,0,No,41,Yes,Yes,Fiber optic,Month-to-month,86,0,0.24111878596945235,1,Medium
+1666,Male,0,No,61,No,No,DSL,One year,62,0,0.10141461931444772,0,Low
+1668,Female,0,No,6,Yes,No,DSL,Month-to-month,21,0,0.21314213116026934,1,Medium
+1680,Male,0,No,18,Yes,No,Fiber optic,Month-to-month,20,0,0.05695704228796772,0,Low
+1685,Male,0,Yes,5,Yes,Yes,DSL,One year,19,0,0.11939057553062526,0,Low
+1693,Female,0,Yes,7,Yes,No,Fiber optic,Month-to-month,20,0,0.112337880207387,0,Low
+1707,Female,1,No,48,Yes,No,DSL,Month-to-month,71,0,0.23126010777961073,1,Medium
+1709,Female,0,No,29,No,No,DSL,Month-to-month,31,1,0.15646626650942566,0,Low
+1711,Female,0,Yes,9,Yes,Yes,Fiber optic,One year,20,0,0.09488546626856613,0,Low
+1724,Female,1,No,67,Yes,Yes,Fiber optic,Month-to-month,106,0,0.18385850510716537,1,Low
+1726,Male,0,No,1,No,Yes,Fiber optic,Two year,35,1,0.44171806706149885,1,Medium
+1727,Male,0,No,68,Yes,No,DSL,One year,25,0,0.021773856239183768,0,Low
+1735,Female,0,No,7,Yes,Yes,Fiber optic,Month-to-month,75,0,0.5711722195182458,1,High
+1738,Female,0,No,3,Yes,Yes,Fiber optic,One year,75,1,0.6073788747902129,1,High
+1739,Female,1,No,1,No,No,DSL,One year,26,1,0.6232944635416076,1,High
+1748,Male,0,No,1,Yes,Yes,DSL,Two year,51,1,0.4262422308801439,1,Medium
+1749,Male,0,No,72,Yes,Yes,DSL,Month-to-month,86,0,0.0975833253655616,0,Low
+1750,Female,0,No,4,Yes,Yes,DSL,Two year,51,1,0.4040478924784006,1,Medium
+1752,Female,0,No,1,Yes,No,DSL,One year,69,1,0.671997320529504,1,High
+1754,Male,0,No,62,Yes,Yes,DSL,Month-to-month,80,0,0.11233655120846782,0,Low
+1755,Female,0,No,15,Yes,No,Fiber optic,Month-to-month,101,1,0.6093465570215265,1,High
+1759,Female,0,No,72,Yes,Yes,Fiber optic,One year,88,0,0.06320559415616342,0,Low
+1768,Male,0,No,15,Yes,Yes,DSL,Month-to-month,96,0,0.5656852031521105,1,High
+1770,Female,0,No,32,No,Yes,DSL,One year,30,0,0.1257977573749164,0,Low
+1776,Male,1,No,16,Yes,No,DSL,Month-to-month,74,0,0.5051567605093773,1,High
+1778,Female,0,No,50,Yes,Yes,DSL,Two year,19,0,0.025899376794645313,0,Low
+1780,Male,0,No,17,Yes,Yes,Fiber optic,Month-to-month,66,0,0.2854707529486451,1,Medium
+1783,Female,0,No,34,Yes,Yes,Fiber optic,Month-to-month,105,0,0.41104162017299445,1,Medium
+1786,Female,0,Yes,41,Yes,No,DSL,Two year,102,0,0.20671127853593074,1,Medium
+1788,Female,0,No,64,Yes,No,DSL,Month-to-month,19,0,0.02340540824037343,0,Low
+1790,Male,1,No,11,Yes,Yes,Fiber optic,Month-to-month,78,0,0.691834769217775,1,High
+1795,Male,0,Yes,20,Yes,No,Fiber optic,Month-to-month,20,0,0.04070363795696071,0,Low
+1800,Male,0,No,66,Yes,Yes,DSL,One year,100,1,0.13683089305283794,0,Low
+1802,Male,0,Yes,2,Yes,No,DSL,Two year,44,0,0.26663022665705866,1,Medium
+1806,Male,1,No,9,Yes,No,DSL,Month-to-month,80,0,0.6909737334047205,1,High
+1815,Male,0,No,10,Yes,No,DSL,Two year,80,0,0.5910536592188068,1,High
+1820,Male,0,No,13,Yes,No,DSL,One year,91,1,0.5315418389922334,1,High
+1822,Male,1,No,23,Yes,Yes,DSL,Month-to-month,104,0,0.6006196698590818,1,High
+1824,Female,0,Yes,51,No,No,DSL,Month-to-month,60,0,0.10891283983893148,0,Low
+1827,Male,0,Yes,1,Yes,No,DSL,Two year,70,0,0.5069900186370455,1,High
+1833,Female,0,No,2,Yes,No,DSL,Month-to-month,62,0,0.615761148676858,1,High
+1834,Male,0,No,69,No,Yes,DSL,One year,60,0,0.08060477890857358,0,Low
+1838,Male,0,Yes,16,Yes,No,Fiber optic,Month-to-month,20,0,0.04602427752424723,0,Low
+1850,Female,0,No,53,Yes,No,Fiber optic,Month-to-month,74,0,0.08574992625700507,0,Low
+1859,Male,0,No,3,Yes,No,DSL,One year,102,1,0.7468599917716566,1,High
+1862,Male,1,No,51,Yes,No,DSL,Month-to-month,94,1,0.3225767646264426,1,Medium
+1864,Female,0,Yes,19,Yes,Yes,DSL,Month-to-month,26,0,0.06308919767887265,0,Low
+1865,Male,0,Yes,60,Yes,No,DSL,Month-to-month,79,0,0.09741479971203372,0,Low
+1873,Male,1,No,1,Yes,Yes,DSL,Two year,74,1,0.708726584101765,1,High
+1876,Male,1,No,30,Yes,Yes,DSL,One year,80,1,0.3731528837634143,1,Medium
+1877,Female,1,No,40,No,No,DSL,One year,39,1,0.2026824374626223,1,Medium
+1883,Female,0,No,13,No,No,DSL,One year,35,1,0.2567002583006603,1,Medium
+1886,Male,0,No,67,Yes,No,DSL,Month-to-month,101,0,0.15445691813531603,0,Low
+1887,Male,0,No,70,Yes,Yes,Fiber optic,Month-to-month,99,0,0.11819509708480341,0,Low
+1890,Female,0,No,72,Yes,No,DSL,Month-to-month,91,0,0.0802942268432096,0,Low
+1901,Female,0,No,40,Yes,Yes,Fiber optic,One year,93,0,0.2752033254995589,1,Medium
+1904,Female,0,No,18,Yes,No,Fiber optic,Month-to-month,75,0,0.34705239482419953,1,Medium
+1905,Female,0,No,3,Yes,No,DSL,One year,74,1,0.6835286686878675,1,High
+1907,Female,0,No,25,No,No,DSL,Month-to-month,34,1,0.19085428237257865,1,Medium
+1911,Female,0,Yes,48,Yes,No,DSL,Two year,80,0,0.09374530554283111,0,Low
+1912,Female,0,Yes,2,Yes,Yes,DSL,Month-to-month,70,1,0.5127755591479878,1,High
+1913,Male,0,No,56,Yes,No,DSL,Month-to-month,93,0,0.1864387201606507,1,Medium
+1919,Male,0,No,27,Yes,Yes,Fiber optic,Month-to-month,19,0,0.0480413940768441,0,Low
+1921,Female,0,No,59,Yes,Yes,Fiber optic,Month-to-month,24,0,0.025781191354150457,0,Low
+1924,Female,0,No,13,Yes,Yes,Fiber optic,Month-to-month,55,0,0.19281251724451023,1,Medium
+1925,Male,1,Yes,66,Yes,Yes,Fiber optic,Two year,108,0,0.1529951790686173,0,Low
+1926,Female,0,No,42,Yes,Yes,DSL,Month-to-month,21,0,0.044839422608598974,0,Low
+1929,Female,0,No,45,Yes,Yes,Fiber optic,Month-to-month,95,0,0.2591970330652952,1,Medium
+1934,Male,0,Yes,23,Yes,No,DSL,Month-to-month,87,0,0.34160699393093413,1,Medium
+1945,Female,0,No,72,Yes,Yes,Fiber optic,Month-to-month,112,0,0.1160091664137481,0,Low
+1946,Female,1,No,11,Yes,Yes,Fiber optic,Month-to-month,90,1,0.7550276113969646,1,High
+1951,Female,0,No,51,Yes,No,DSL,Month-to-month,88,0,0.1618394207185567,0,Low
+1955,Male,0,No,23,Yes,Yes,Fiber optic,Two year,19,0,0.03862342341604444,0,Low
+1958,Male,1,No,3,Yes,No,DSL,Two year,76,1,0.7135317574893723,1,High
+1959,Male,1,No,58,Yes,Yes,Fiber optic,Month-to-month,99,0,0.28553405198832676,1,Medium
+1961,Male,0,No,5,Yes,No,Fiber optic,Month-to-month,75,0,0.6188945320980672,1,High
+1964,Male,0,No,16,Yes,No,Fiber optic,Month-to-month,20,1,0.06090865854033317,0,Low
+1967,Female,1,No,72,Yes,No,DSL,Month-to-month,108,0,0.17867169685090625,1,Low
+1980,Male,0,Yes,7,Yes,Yes,Fiber optic,Month-to-month,19,0,0.10439309998935543,0,Low
+1984,Female,0,Yes,72,Yes,Yes,Fiber optic,Month-to-month,104,0,0.07822162242731007,0,Low
+1991,Male,0,No,22,Yes,Yes,Fiber optic,Month-to-month,55,0,0.16897638950962648,0,Low
+1993,Female,0,Yes,44,Yes,Yes,Fiber optic,Two year,20,0,0.020447269452499185,0,Low
+1999,Male,0,No,1,No,No,DSL,Month-to-month,30,1,0.510783477880531,1,High
+2001,Female,0,No,50,Yes,No,DSL,Month-to-month,82,0,0.14035480261122407,0,Low
+2002,Male,0,No,46,No,No,DSL,One year,31,0,0.08528813047753879,0,Low
+2009,Female,1,No,9,Yes,Yes,DSL,Month-to-month,75,1,0.6786520511012908,1,High
+2010,Male,0,No,70,Yes,No,Fiber optic,Month-to-month,99,0,0.11333240619288716,0,Low
+2014,Female,1,No,49,Yes,No,DSL,Month-to-month,44,0,0.10387088981647573,0,Low
+2015,Male,0,No,7,Yes,No,Fiber optic,Month-to-month,64,0,0.4970352807037281,1,High
+2019,Female,1,No,40,Yes,Yes,Fiber optic,Month-to-month,92,0,0.3998793985464279,1,Medium
+2021,Male,0,No,24,Yes,Yes,DSL,Month-to-month,90,1,0.46012489546504054,1,Medium
+2024,Female,1,No,44,Yes,Yes,DSL,Month-to-month,75,0,0.28994930178292194,1,Medium
+2029,Male,0,Yes,61,Yes,Yes,DSL,Two year,21,0,0.015461890733394901,0,Low
+2030,Female,0,No,42,Yes,No,DSL,One year,86,0,0.20754283302991214,1,Medium
+2035,Female,0,No,7,Yes,Yes,Fiber optic,Month-to-month,75,1,0.5711722195182458,1,High
+2041,Male,0,No,62,Yes,No,Fiber optic,Month-to-month,74,0,0.08287504063351554,0,Low
+2050,Female,1,No,5,Yes,No,DSL,Month-to-month,81,0,0.7562968604413083,1,High
+2057,Male,0,Yes,29,Yes,No,DSL,Month-to-month,76,0,0.22276652416858214,1,Medium
+2060,Female,0,Yes,8,Yes,Yes,DSL,Month-to-month,45,0,0.2455019883541093,1,Medium
+2067,Female,0,Yes,36,Yes,Yes,Fiber optic,One year,51,0,0.06555109606146556,0,Low
+2069,Female,0,Yes,2,No,Yes,Fiber optic,Month-to-month,30,0,0.3320628465204737,1,Medium
+2074,Female,0,No,8,Yes,Yes,Fiber optic,Month-to-month,20,0,0.1332566980699723,0,Low
+2076,Male,0,No,1,No,Yes,DSL,Two year,45,1,0.567035235503357,1,High
+2077,Male,0,Yes,60,Yes,No,DSL,Month-to-month,60,0,0.05898816126863369,0,Low
+2079,Male,0,Yes,22,Yes,Yes,DSL,One year,51,0,0.09546830387877368,0,Low
+2082,Male,0,No,13,Yes,Yes,Fiber optic,Two year,19,0,0.04925762431101608,0,Low
+2084,Female,1,No,6,Yes,No,DSL,Two year,74,0,0.7197246426681557,1,High
+2085,Male,1,No,38,Yes,No,Fiber optic,Month-to-month,103,0,0.4966465753394412,1,High
+2098,Female,0,No,2,Yes,No,DSL,One year,81,1,0.7271249326866629,1,High
+2099,Female,0,No,4,Yes,No,Fiber optic,Month-to-month,78,1,0.6603685722768684,1,High
+2100,Female,0,No,67,Yes,No,DSL,Month-to-month,66,0,0.05611819488831878,0,Low
+2105,Male,1,No,67,Yes,No,DSL,Month-to-month,84,0,0.15708045830568937,0,Low
+2116,Female,1,No,71,Yes,Yes,Fiber optic,Month-to-month,90,0,0.11806975860522595,0,Low
+2129,Male,0,Yes,72,Yes,No,Fiber optic,Two year,84,0,0.04452916999421127,0,Low
+2134,Male,0,No,1,Yes,No,DSL,Two year,70,1,0.6188164083922264,1,High
+2136,Male,0,No,60,Yes,No,DSL,Month-to-month,20,0,0.027109532992759856,0,Low
+2147,Female,0,No,11,Yes,No,DSL,Month-to-month,94,0,0.7243559991178791,1,High
+2149,Female,0,No,1,Yes,Yes,DSL,Month-to-month,20,0,0.2294604560280448,1,Medium
+2152,Male,0,Yes,72,Yes,No,DSL,Month-to-month,20,0,0.01581861089798516,0,Low
+2164,Male,0,Yes,41,Yes,No,DSL,One year,68,0,0.09413026038517924,0,Low
+2174,Male,0,No,34,Yes,Yes,Fiber optic,Two year,105,0,0.390012789964204,1,Medium
+2176,Male,0,No,7,Yes,No,DSL,One year,19,0,0.20512495438302647,1,Medium
+2177,Male,0,Yes,51,Yes,Yes,DSL,Two year,84,0,0.10456972963236418,0,Low
+2178,Male,0,No,21,Yes,No,Fiber optic,Month-to-month,20,0,0.051568054589393564,0,Low
+2185,Male,0,No,35,Yes,No,DSL,Two year,60,0,0.11784558825763401,0,Low
+2197,Female,0,No,40,Yes,Yes,DSL,Two year,81,0,0.20008513529629676,1,Medium
+2201,Female,0,Yes,54,Yes,No,Fiber optic,Month-to-month,104,0,0.15160298424256693,0,Low
+2209,Male,0,No,15,Yes,Yes,Fiber optic,Month-to-month,88,0,0.5028671514166825,1,High
+2210,Male,0,Yes,1,Yes,No,DSL,Two year,19,1,0.13089152834212195,0,Low
+2213,Female,0,No,32,Yes,No,DSL,One year,101,0,0.37893523557390923,1,Medium
+2214,Female,0,Yes,41,No,No,DSL,Month-to-month,35,0,0.08614490755247017,0,Low
+2216,Male,0,Yes,17,Yes,No,DSL,Two year,62,0,0.13700270273807735,0,Low
+2222,Male,0,No,49,Yes,No,DSL,Two year,75,0,0.1096067727247263,0,Low
+2232,Female,0,No,29,Yes,No,Fiber optic,Month-to-month,67,0,0.18379064993820218,1,Low
+2235,Male,0,No,1,Yes,No,DSL,One year,70,1,0.6335941658102566,1,High
+2236,Female,0,No,66,Yes,No,Fiber optic,Month-to-month,91,0,0.08349222679694719,0,Low
+2238,Female,0,Yes,19,Yes,Yes,Fiber optic,Month-to-month,20,0,0.04709284803573999,0,Low
+2242,Male,0,No,10,Yes,Yes,Fiber optic,Month-to-month,90,1,0.7085085758693715,1,High
+2243,Female,0,No,37,Yes,Yes,DSL,Month-to-month,68,0,0.18009991377772425,1,Low
+2266,Female,0,Yes,62,Yes,No,Fiber optic,Month-to-month,55,0,0.035587469742091184,0,Low
+2267,Female,1,No,37,Yes,No,DSL,One year,76,1,0.3202300022143381,1,Medium
+2272,Female,0,No,50,Yes,No,DSL,One year,96,0,0.19121082255872102,1,Medium
+2282,Male,0,No,7,Yes,No,DSL,Two year,89,1,0.6742189920072997,1,High
+2285,Male,0,Yes,40,Yes,No,DSL,Month-to-month,75,0,0.15007951780218384,0,Low
+2289,Male,0,Yes,65,Yes,Yes,Fiber optic,One year,25,0,0.014754396372704473,0,Low
+2295,Male,0,Yes,30,No,No,DSL,Month-to-month,44,0,0.14777229312698772,0,Low
+2303,Male,0,No,67,No,No,DSL,Month-to-month,51,0,0.07088249415144865,0,Low
+2312,Female,0,No,8,No,No,DSL,Month-to-month,29,0,0.4415251518716134,1,Medium
+2317,Male,0,No,51,Yes,Yes,DSL,One year,112,0,0.2786254397854659,1,Medium
+2324,Female,0,Yes,65,Yes,Yes,Fiber optic,Month-to-month,82,0,0.06239643564942502,0,Low
+2331,Female,0,No,9,Yes,Yes,DSL,Two year,95,1,0.690379250428114,1,High
+2335,Female,0,Yes,47,Yes,No,DSL,One year,20,0,0.024526703786797378,0,Low
+2346,Female,0,No,46,Yes,Yes,Fiber optic,Month-to-month,64,0,0.11610302885979575,0,Low
+2348,Female,0,No,68,Yes,No,DSL,One year,85,0,0.07543620301752862,0,Low
+2351,Male,0,No,64,Yes,Yes,Fiber optic,One year,20,0,0.01939966691854828,0,Low
+2355,Male,0,No,54,Yes,No,Fiber optic,Month-to-month,75,0,0.10786546478859405,0,Low
+2359,Female,1,No,60,No,No,DSL,Month-to-month,49,0,0.12315329483213389,0,Low
+2369,Female,0,Yes,5,Yes,Yes,DSL,Two year,51,0,0.2751950941533695,1,Medium
+2381,Female,0,No,43,Yes,No,DSL,One year,86,0,0.20009779204297318,1,Medium
+2384,Female,1,No,50,Yes,No,DSL,Month-to-month,83,0,0.25387819638848386,1,Medium
+2388,Female,1,No,2,Yes,No,DSL,Two year,80,1,0.7725307709697988,1,High
+2394,Female,0,No,62,Yes,No,DSL,Month-to-month,104,0,0.15787398059245955,0,Low
+2404,Male,0,No,22,Yes,Yes,Fiber optic,Month-to-month,59,1,0.19548401047954936,1,Medium
+2417,Female,0,No,57,Yes,No,DSL,Month-to-month,20,0,0.02831812244008788,0,Low
+2425,Male,0,No,3,Yes,Yes,Fiber optic,Month-to-month,99,1,0.7907961106441376,1,High
+2432,Male,0,No,19,Yes,No,DSL,Month-to-month,60,0,0.26579642166162154,1,Medium
+2433,Female,0,No,72,Yes,Yes,DSL,Two year,91,0,0.0775983053004498,0,Low
+2435,Male,0,No,71,Yes,Yes,DSL,Two year,106,0,0.12110082648738922,0,Low
+2446,Male,0,Yes,1,Yes,No,DSL,Month-to-month,70,1,0.549258516211034,1,High
+2466,Female,0,Yes,4,Yes,No,DSL,One year,20,0,0.14429915896797205,0,Low
+2469,Female,1,No,5,No,Yes,Fiber optic,Two year,28,1,0.4787697608894281,1,High
+2470,Male,0,No,8,Yes,Yes,Fiber optic,Month-to-month,86,0,0.6966229713929418,1,High
+2473,Male,0,Yes,2,Yes,Yes,Fiber optic,Month-to-month,20,0,0.1281951105767919,0,Low
+2476,Male,1,No,34,Yes,No,DSL,Two year,69,0,0.2455037791502966,1,Medium
+2481,Female,0,No,26,Yes,No,Fiber optic,Month-to-month,56,0,0.14812134869817628,0,Low
+2490,Female,0,Yes,25,Yes,Yes,Fiber optic,Two year,20,0,0.03199088713486876,0,Low
+2495,Female,1,No,15,Yes,No,DSL,One year,95,0,0.6416994044915145,1,High
+2496,Female,0,No,26,Yes,Yes,DSL,One year,79,0,0.3121976497093106,1,Medium
+2497,Female,1,Yes,3,Yes,No,DSL,One year,88,1,0.699064476037104,1,High
+2501,Female,0,Yes,45,No,No,DSL,Month-to-month,51,0,0.10938994057294611,0,Low
+2504,Female,0,No,62,Yes,Yes,DSL,One year,92,0,0.12556528241962595,0,Low
+2505,Female,0,Yes,54,Yes,No,DSL,Month-to-month,60,0,0.05730495653715722,0,Low
+2509,Female,0,No,30,Yes,No,DSL,One year,79,0,0.26662436189484434,1,Medium
+2513,Male,0,No,17,No,No,DSL,Two year,25,0,0.13717927972848917,0,Low
+2517,Male,0,No,71,Yes,Yes,Fiber optic,Month-to-month,116,0,0.15583108197357678,0,Low
+2519,Male,0,No,7,Yes,Yes,DSL,Two year,55,0,0.39380773270816877,1,Medium
+2528,Female,0,Yes,15,Yes,No,DSL,Two year,25,0,0.0524783565851684,0,Low
+2530,Female,0,No,6,Yes,No,DSL,Month-to-month,90,1,0.7410148000905933,1,High
+2537,Male,0,No,70,Yes,Yes,Fiber optic,Month-to-month,79,0,0.0742634160994692,0,Low
+2538,Male,0,No,44,Yes,No,Fiber optic,Month-to-month,91,0,0.23096729691382714,1,Medium
+2550,Male,0,No,45,Yes,Yes,Fiber optic,One year,81,0,0.18537847338232502,1,Medium
+2556,Female,1,No,6,Yes,No,DSL,Month-to-month,98,1,0.7995545927643534,1,High
+2566,Male,0,Yes,1,Yes,No,DSL,One year,74,1,0.5299994566387766,1,High
+2567,Female,0,No,10,Yes,Yes,Fiber optic,Month-to-month,19,0,0.12026804710713736,0,Low
+2568,Male,1,No,14,Yes,No,DSL,Two year,96,0,0.6351152983640035,1,High
+2572,Male,0,No,32,Yes,Yes,Fiber optic,Month-to-month,93,0,0.39107202133714675,1,Medium
+2585,Female,0,Yes,61,No,No,Fiber optic,One year,51,0,0.04667093679266984,0,Low
+2588,Female,0,No,9,Yes,No,DSL,Month-to-month,20,0,0.1876572444446427,1,Medium
+2593,Male,0,No,42,Yes,No,DSL,Month-to-month,106,1,0.3622994563333963,1,Medium
+2595,Female,0,Yes,71,Yes,Yes,DSL,Two year,96,0,0.06095835965271391,0,Low
+2600,Female,0,No,25,Yes,No,Fiber optic,Month-to-month,20,0,0.04892020087885774,0,Low
+2601,Female,0,No,36,Yes,Yes,Fiber optic,Month-to-month,99,1,0.35620040551541915,1,Medium
+2604,Male,0,No,63,Yes,No,DSL,Two year,80,0,0.07666070747205002,0,Low
+2612,Male,1,No,65,Yes,No,DSL,Two year,93,0,0.15105393673812906,0,Low
+2621,Female,0,No,52,Yes,No,DSL,Two year,50,0,0.04778625704414183,0,Low
+2623,Male,0,Yes,64,Yes,No,Fiber optic,Month-to-month,20,0,0.016158352813487813,0,Low
+2627,Female,0,No,72,Yes,No,DSL,Two year,105,0,0.08766290914053933,0,Low
+2631,Female,1,No,66,Yes,Yes,Fiber optic,Two year,103,0,0.154670098653879,0,Low
+2633,Male,0,No,35,Yes,No,Fiber optic,Month-to-month,102,1,0.3911885843102128,1,Medium
+2641,Male,0,No,44,Yes,No,DSL,Two year,71,0,0.11370773753441256,0,Low
+2653,Male,0,Yes,29,Yes,Yes,Fiber optic,Month-to-month,71,1,0.20887441615803962,1,Medium
+2654,Female,0,No,58,No,No,DSL,Month-to-month,45,0,0.07507405419273468,0,Low
+2670,Female,0,No,28,Yes,No,DSL,Two year,26,0,0.05382706528701109,0,Low
+2673,Male,1,No,65,Yes,Yes,Fiber optic,Month-to-month,103,0,0.23458273989115183,1,Medium
+2691,Male,0,No,11,Yes,No,DSL,Month-to-month,20,0,0.17035126655311186,1,Low
+2692,Male,0,No,3,Yes,No,DSL,Month-to-month,65,0,0.5944878781356161,1,High
+2696,Female,0,No,66,Yes,Yes,Fiber optic,Month-to-month,89,0,0.08616992564621702,0,Low
+2698,Female,1,No,5,Yes,No,DSL,Month-to-month,70,0,0.718464766260455,1,High
+2705,Male,0,No,31,Yes,No,Fiber optic,Two year,59,0,0.10899224914796614,0,Low
+2706,Female,0,No,35,Yes,No,Fiber optic,Month-to-month,100,1,0.3620176105000856,1,Medium
+2711,Male,0,Yes,67,Yes,No,DSL,One year,26,0,0.016210377058550187,0,Low
+2716,Female,1,No,4,Yes,No,DSL,Month-to-month,75,1,0.7412130134404334,1,High
+2719,Male,0,No,12,Yes,No,Fiber optic,Month-to-month,75,0,0.5400221722842339,1,High
+2720,Male,0,No,12,Yes,No,Fiber optic,One year,85,0,0.590103178990534,1,High
+2729,Female,0,Yes,2,Yes,Yes,Fiber optic,One year,20,0,0.12066533306348176,0,Low
+2735,Male,0,Yes,66,Yes,Yes,Fiber optic,Month-to-month,25,0,0.018642746056946328,0,Low
+2736,Female,0,No,72,Yes,Yes,Fiber optic,Month-to-month,60,0,0.040872831523038854,0,Low
+2744,Male,1,No,51,Yes,No,DSL,One year,80,0,0.20518204227356737,1,Medium
+2745,Female,0,No,5,Yes,No,DSL,Two year,85,1,0.6909070549276141,1,High
+2746,Female,0,No,43,Yes,Yes,DSL,Two year,115,0,0.38716576915340634,1,Medium
+2750,Female,1,No,22,Yes,Yes,Fiber optic,One year,70,0,0.3327420231743976,1,Medium
+2751,Male,1,No,6,Yes,No,DSL,Two year,85,1,0.7292212510747396,1,High
+2752,Male,0,Yes,31,Yes,Yes,Fiber optic,One year,89,0,0.24878055645785535,1,Medium
+2756,Female,0,No,1,Yes,Yes,Fiber optic,Two year,54,0,0.3842342950192826,1,Medium
+2767,Male,1,No,53,Yes,No,DSL,Month-to-month,60,1,0.14356018308496424,0,Low
+2779,Male,0,No,71,Yes,No,DSL,Two year,99,0,0.09562484909334391,0,Low
+2780,Female,0,Yes,13,Yes,No,Fiber optic,Month-to-month,20,0,0.04811462364405003,0,Low
+2782,Male,0,No,29,Yes,No,DSL,Month-to-month,94,0,0.4086929159652284,1,Medium
+2784,Male,0,Yes,48,Yes,Yes,Fiber optic,Month-to-month,56,0,0.06891646689173493,0,Low
+2786,Male,0,Yes,59,Yes,No,DSL,Month-to-month,77,0,0.09479958060657419,0,Low
+2787,Male,1,No,30,Yes,Yes,Fiber optic,Month-to-month,106,0,0.6127578730954716,1,High
+2788,Female,0,No,32,Yes,No,DSL,One year,21,0,0.050181037625931124,0,Low
+2789,Male,0,No,3,Yes,No,DSL,Month-to-month,92,0,0.7336109163221622,1,High
+2792,Male,0,No,1,Yes,No,DSL,Two year,70,0,0.6188164083922264,1,High
+2793,Female,0,Yes,54,Yes,Yes,Fiber optic,One year,91,0,0.09133826651103327,0,Low
+2794,Male,0,Yes,72,Yes,Yes,DSL,One year,106,0,0.09509388361093386,0,Low
+2797,Female,0,Yes,41,Yes,No,DSL,Two year,78,0,0.11136563365393189,0,Low
+2800,Male,1,No,12,Yes,No,Fiber optic,Month-to-month,84,1,0.7130451017214723,1,High
+2801,Male,0,No,55,Yes,No,Fiber optic,Month-to-month,64,0,0.07720750731685361,0,Low
+2802,Male,0,No,72,Yes,No,DSL,Month-to-month,104,0,0.13447362005245297,0,Low
+2803,Female,1,No,65,Yes,No,DSL,Month-to-month,109,0,0.24666587340541543,1,Medium
+2806,Male,0,No,62,Yes,No,DSL,One year,102,1,0.15978748634336246,0,Low
+2808,Male,0,No,8,Yes,No,Fiber optic,Month-to-month,94,1,0.728122123350687,1,High
+2811,Male,0,No,10,Yes,Yes,DSL,Two year,72,1,0.5243172017248594,1,High
+2812,Female,1,No,43,Yes,Yes,Fiber optic,Month-to-month,110,1,0.46996044911521984,1,High
+2822,Male,0,Yes,7,Yes,Yes,DSL,Two year,45,0,0.21965654010855143,1,Medium
+2830,Male,0,No,61,Yes,No,Fiber optic,Month-to-month,104,0,0.17679203365320828,1,Low
+2836,Female,0,Yes,31,Yes,Yes,DSL,Two year,87,1,0.23297415374423058,1,Medium
+2842,Male,0,Yes,61,Yes,No,DSL,Month-to-month,20,0,0.019871503995806273,0,Low
+2847,Female,0,No,33,Yes,Yes,Fiber optic,Month-to-month,80,0,0.2542199589584476,1,Medium
+2855,Female,1,No,16,Yes,No,DSL,Month-to-month,59,1,0.42194731477022424,1,Medium
+2856,Male,1,No,58,Yes,No,DSL,Two year,109,1,0.2730383043497397,1,Medium
+2860,Female,0,No,13,No,Yes,Fiber optic,Month-to-month,31,0,0.18303502723077694,1,Low
+2862,Male,1,No,1,Yes,No,Fiber optic,Month-to-month,20,1,0.3067020399844285,1,Medium
+2866,Male,0,No,8,Yes,No,Fiber optic,Month-to-month,101,1,0.7640399278528435,1,High
+2868,Female,0,No,46,Yes,No,DSL,One year,53,0,0.07749107651532042,0,Low
+2871,Male,0,No,5,Yes,Yes,Fiber optic,Two year,95,1,0.7481954465681678,1,High
+2873,Female,0,No,58,Yes,No,DSL,Month-to-month,95,0,0.14885455914053455,0,Low
+2885,Male,1,No,5,Yes,Yes,Fiber optic,Month-to-month,70,1,0.684453439904852,1,High
+2887,Male,1,No,59,Yes,Yes,Fiber optic,Month-to-month,94,1,0.24969565641593858,1,Medium
+2890,Female,1,No,5,No,No,DSL,One year,46,1,0.7032571600244686,1,High
+2895,Male,0,No,47,Yes,No,Fiber optic,Month-to-month,74,0,0.13004485911850677,0,Low
+2896,Male,0,No,3,No,Yes,Fiber optic,Month-to-month,41,0,0.5212399689589022,1,High
+2903,Male,0,Yes,5,Yes,Yes,DSL,One year,20,0,0.12282604287807529,0,Low
+2905,Female,0,No,52,Yes,No,DSL,Month-to-month,58,0,0.07096434839634465,0,Low
+2910,Female,0,No,16,No,Yes,DSL,Two year,39,0,0.2129548480640945,1,Medium
+2911,Male,0,No,24,Yes,No,DSL,Two year,93,0,0.4108110642430976,1,Medium
+2916,Female,0,No,24,Yes,No,DSL,Month-to-month,69,0,0.302687404478305,1,Medium
+2923,Male,0,No,50,Yes,Yes,Fiber optic,Two year,98,0,0.21818040455394414,1,Medium
+2939,Male,0,Yes,54,Yes,No,DSL,Month-to-month,20,0,0.02353260923013944,0,Low
+2940,Female,0,No,13,Yes,No,DSL,One year,79,0,0.4570082585008702,1,Medium
+2941,Female,1,Yes,22,Yes,Yes,Fiber optic,Month-to-month,85,0,0.391523292621536,1,Medium
+2945,Female,0,No,53,Yes,No,Fiber optic,Month-to-month,20,0,0.024137922019249025,0,Low
+2954,Male,1,No,63,No,No,DSL,Month-to-month,36,0,0.09390825672012254,0,Low
+2957,Female,0,No,66,No,No,DSL,Month-to-month,62,0,0.08347219364309567,0,Low
+2968,Male,0,Yes,67,Yes,No,Fiber optic,Month-to-month,19,0,0.01477349204504326,0,Low
+2971,Female,0,No,71,No,Yes,Fiber optic,Two year,47,0,0.03921235976168997,0,Low
+2981,Male,0,No,20,Yes,No,DSL,Month-to-month,59,0,0.2489367398043607,1,Medium
+2983,Male,1,No,3,Yes,No,DSL,One year,95,0,0.7617579728359049,1,High
+2985,Male,0,Yes,57,Yes,No,Fiber optic,Month-to-month,98,0,0.14577735114278387,0,Low
+2988,Female,0,Yes,67,No,No,Fiber optic,Month-to-month,54,0,0.04791930796668801,0,Low
+2995,Male,0,No,72,Yes,Yes,DSL,One year,89,0,0.09181467819507284,0,Low
+3008,Female,0,No,37,Yes,Yes,DSL,Month-to-month,20,0,0.04806158733588261,0,Low
+3013,Female,0,Yes,50,Yes,No,DSL,Month-to-month,71,0,0.08577555420227634,0,Low
+3015,Male,0,Yes,9,Yes,No,Fiber optic,Month-to-month,79,1,0.49798703934325855,1,High
+3016,Male,0,No,36,Yes,Yes,DSL,One year,95,0,0.33065444780006653,1,Medium
+3026,Male,0,Yes,68,Yes,No,DSL,Month-to-month,80,0,0.08092715817017519,0,Low
+3032,Male,0,No,4,Yes,No,Fiber optic,Month-to-month,19,0,0.16759593300194764,0,Low
+3033,Female,0,No,3,No,No,DSL,One year,29,0,0.5021989052867367,1,High
+3035,Male,1,No,2,Yes,Yes,Fiber optic,Month-to-month,94,1,0.8024290711827179,1,High
+3043,Male,0,No,30,Yes,No,DSL,Month-to-month,21,0,0.05504668376913463,0,Low
+3048,Female,1,No,8,Yes,Yes,Fiber optic,Month-to-month,74,0,0.6833339191978246,1,High
+3057,Female,0,No,42,Yes,No,DSL,Two year,84,0,0.17945622793124447,1,Low
+3061,Male,0,Yes,10,No,No,DSL,Month-to-month,54,0,0.49295156619637864,1,High
+3068,Female,0,No,11,Yes,Yes,Fiber optic,Month-to-month,89,0,0.6538347263981955,1,High
+3071,Female,1,No,2,Yes,No,DSL,Month-to-month,71,1,0.7380756746945112,1,High
+3072,Male,1,No,16,Yes,No,DSL,Month-to-month,99,1,0.6383052421275973,1,High
+3075,Female,0,No,48,Yes,No,DSL,Month-to-month,104,0,0.3030927627619782,1,Medium
+3091,Male,0,Yes,44,Yes,Yes,Fiber optic,Month-to-month,21,0,0.02749205156826366,0,Low
+3095,Female,1,No,18,Yes,Yes,Fiber optic,Month-to-month,50,0,0.22409056522984502,1,Medium
+3096,Female,0,No,71,No,No,Fiber optic,Month-to-month,61,0,0.0600912139422185,0,Low
+3097,Female,0,No,30,Yes,No,DSL,One year,55,0,0.1413945916466848,0,Low
+3098,Male,0,Yes,28,No,No,DSL,Month-to-month,60,0,0.22558895399771461,1,Medium
+3100,Male,0,Yes,18,Yes,No,DSL,One year,20,0,0.0440733812324477,0,Low
+3109,Female,0,No,3,Yes,No,DSL,Two year,79,1,0.6718030596427353,1,High
+3110,Male,0,No,37,Yes,No,Fiber optic,Month-to-month,66,0,0.1357324021981451,0,Low
+3120,Female,0,No,56,Yes,No,DSL,Month-to-month,91,0,0.144130959250105,0,Low
+3129,Male,1,No,16,Yes,No,DSL,One year,74,1,0.45578169113651157,1,Medium
+3132,Female,0,No,9,Yes,Yes,Fiber optic,Month-to-month,51,0,0.3248578458779728,1,Medium
+3143,Male,0,Yes,37,Yes,No,Fiber optic,Month-to-month,93,0,0.260109227798615,1,Medium
+3144,Female,0,No,43,Yes,No,DSL,One year,20,0,0.036088970594469506,0,Low
+3147,Female,0,Yes,27,Yes,No,DSL,Month-to-month,66,0,0.1899176318177481,1,Medium
+3149,Female,0,Yes,1,Yes,No,Fiber optic,One year,21,1,0.1348115098342606,0,Low
+3150,Male,0,Yes,43,No,Yes,DSL,Two year,40,0,0.0727338466425191,0,Low
+3151,Male,0,Yes,48,Yes,Yes,DSL,Two year,112,0,0.21871743032648647,1,Medium
+3156,Female,1,No,3,No,No,DSL,Month-to-month,25,1,0.5893269837230061,1,High
+3160,Female,0,No,10,Yes,No,DSL,Two year,95,1,0.7071106221318934,1,High
+3161,Female,0,No,46,Yes,No,DSL,Month-to-month,109,0,0.35704164753697687,1,Medium
+3174,Male,1,No,40,Yes,Yes,DSL,Month-to-month,98,0,0.46141151978166994,1,Medium
+3186,Male,0,Yes,1,No,No,DSL,One year,24,0,0.3259286995957534,1,Medium
+3199,Male,0,No,58,Yes,Yes,DSL,One year,25,0,0.029033386926884078,0,Low
+3202,Female,0,Yes,66,Yes,Yes,Fiber optic,Month-to-month,49,0,0.029711658347824993,0,Low
+3214,Female,0,No,68,Yes,Yes,Fiber optic,Month-to-month,64,0,0.048854472432462236,0,Low
+3220,Female,1,Yes,28,No,No,DSL,Month-to-month,36,0,0.20821426230243648,1,Medium
+3235,Female,0,No,2,No,No,Fiber optic,Month-to-month,43,1,0.5521353544813888,1,High
+3240,Male,1,No,8,No,No,DSL,Month-to-month,43,0,0.6436959996652752,1,High
+3243,Male,0,No,8,Yes,No,Fiber optic,One year,74,1,0.55345201141318,1,High
+3247,Female,0,No,29,Yes,No,DSL,Month-to-month,79,1,0.309544337064696,1,Medium
+3249,Female,0,No,16,Yes,No,DSL,Month-to-month,85,1,0.5123076240490754,1,High
+3251,Male,0,No,68,Yes,No,DSL,Month-to-month,71,0,0.07000660810807907,0,Low
+3255,Male,0,Yes,19,Yes,Yes,Fiber optic,One year,49,0,0.08888771642644454,0,Low
+3268,Male,0,No,60,Yes,No,DSL,One year,79,0,0.0953611179903711,0,Low
+3278,Female,0,No,66,No,No,DSL,One year,61,0,0.08141293543217053,0,Low
+3286,Male,0,No,39,Yes,No,DSL,Month-to-month,50,0,0.09696330128844048,0,Low
+3297,Female,0,No,68,Yes,Yes,Fiber optic,Month-to-month,115,0,0.14282286265674868,0,Low
+3301,Male,0,No,1,Yes,No,DSL,Two year,46,0,0.419440791713706,1,Medium
+3305,Female,0,No,59,Yes,Yes,Fiber optic,Month-to-month,80,0,0.08831736790482592,0,Low
+3318,Male,0,No,44,Yes,No,Fiber optic,One year,100,0,0.23412033536716415,1,Medium
+3322,Female,0,Yes,23,Yes,Yes,Fiber optic,Month-to-month,24,0,0.04819913535454806,0,Low
+3332,Female,0,No,44,No,No,DSL,Month-to-month,49,0,0.1526828414313992,0,Low
+3342,Female,0,No,22,No,Yes,Fiber optic,Two year,51,0,0.2036369818076428,1,Medium
+3343,Male,0,No,35,Yes,No,DSL,Two year,89,0,0.2500253008340061,1,Medium
+3351,Female,0,No,10,Yes,Yes,Fiber optic,Month-to-month,21,0,0.12860452341798176,0,Low
+3357,Female,1,No,16,Yes,Yes,DSL,One year,96,1,0.5707362545828817,1,High
+3361,Male,0,Yes,1,Yes,No,Fiber optic,Month-to-month,20,1,0.14281187099976708,0,Low
+3364,Male,0,Yes,40,Yes,Yes,Fiber optic,One year,55,1,0.06540988961083309,0,Low
+3374,Male,0,No,22,Yes,Yes,DSL,Two year,25,0,0.060814899242307596,0,Low
+3377,Male,0,No,72,Yes,Yes,DSL,Two year,118,1,0.13469328665911132,0,Low
+3378,Male,0,No,72,Yes,No,Fiber optic,Month-to-month,80,0,0.07003362819881642,0,Low
+3382,Male,1,Yes,50,Yes,No,Fiber optic,Month-to-month,75,0,0.1683288034367826,0,Low
+3387,Male,1,No,65,Yes,No,DSL,Month-to-month,104,0,0.24067591836354663,1,Medium
+3395,Female,0,Yes,61,Yes,No,DSL,Month-to-month,115,0,0.1657893154706774,0,Low
+3397,Female,0,No,41,Yes,Yes,DSL,Month-to-month,70,1,0.16935285797807084,0,Low
+3398,Female,0,No,68,Yes,No,DSL,Month-to-month,26,0,0.024282838235017524,0,Low
+3404,Male,0,Yes,6,Yes,Yes,DSL,Month-to-month,70,0,0.4751059385523208,1,High
+3407,Male,0,Yes,49,Yes,No,DSL,One year,60,0,0.06275980434040668,0,Low
+3409,Male,0,Yes,15,Yes,Yes,Fiber optic,Month-to-month,65,0,0.24951222893600702,1,Medium
+3416,Female,0,Yes,34,Yes,Yes,DSL,Two year,61,0,0.10693706226737139,0,Low
+3418,Female,0,Yes,67,Yes,Yes,Fiber optic,One year,112,0,0.08932683933513401,0,Low
+3419,Female,0,Yes,19,Yes,No,DSL,Two year,76,0,0.23407434539331703,1,Medium
+3425,Male,0,No,23,Yes,Yes,Fiber optic,Month-to-month,75,1,0.32439540892585655,1,Medium
+3426,Female,0,No,52,Yes,Yes,DSL,Two year,105,1,0.23314658738505456,1,Medium
+3441,Female,0,No,31,Yes,Yes,Fiber optic,Month-to-month,21,0,0.04828749349076996,0,Low
+3446,Female,0,Yes,4,Yes,No,DSL,Month-to-month,98,1,0.7140246934693293,1,High
+3449,Male,0,No,72,Yes,Yes,Fiber optic,Two year,110,0,0.10587942199798704,0,Low
+3455,Female,1,No,13,Yes,No,DSL,Month-to-month,82,1,0.6124250019680927,1,High
+3459,Female,0,Yes,13,Yes,Yes,Fiber optic,Month-to-month,20,0,0.05439209729426836,0,Low
+3460,Male,0,No,64,Yes,Yes,DSL,Two year,104,0,0.1533128497824273,0,Low
+3463,Female,0,Yes,11,No,No,DSL,Two year,51,0,0.3822583685529625,1,Medium
+3468,Male,0,Yes,72,Yes,No,Fiber optic,Month-to-month,88,0,0.0679724779440681,0,Low
+3472,Male,0,Yes,55,Yes,Yes,Fiber optic,One year,90,0,0.10399152725723049,0,Low
+3481,Female,0,No,6,No,No,Fiber optic,Month-to-month,51,0,0.5756175095140387,1,High
+3499,Male,0,No,7,Yes,Yes,DSL,Month-to-month,87,1,0.6790347263234705,1,High
+3503,Female,0,Yes,13,Yes,No,Fiber optic,Month-to-month,89,0,0.44739559478919494,1,Medium
+3509,Male,0,Yes,15,Yes,Yes,DSL,Month-to-month,20,0,0.05748406688162969,0,Low
+3515,Male,0,No,63,Yes,No,DSL,Month-to-month,72,0,0.08361779263832858,0,Low
+3533,Male,0,No,11,Yes,No,Fiber optic,Month-to-month,76,0,0.5597348788432402,1,High
+3549,Female,0,Yes,71,Yes,Yes,Fiber optic,Month-to-month,109,0,0.08874553093535471,0,Low
+3555,Male,1,No,11,Yes,No,Fiber optic,One year,60,0,0.5342750590825482,1,High
+3566,Female,0,Yes,18,Yes,No,DSL,Month-to-month,58,0,0.18397352627054941,1,Low
+3570,Female,0,Yes,34,Yes,No,DSL,Month-to-month,25,0,0.045403277540503294,0,Low
+3572,Male,0,No,31,Yes,No,DSL,Month-to-month,82,0,0.2908225858726193,1,Medium
+3579,Male,0,No,18,Yes,Yes,Fiber optic,Month-to-month,50,1,0.15889029192311255,0,Low
+3594,Male,1,No,72,Yes,Yes,Fiber optic,Month-to-month,114,0,0.2054967935314248,1,Medium
+3597,Male,0,Yes,1,Yes,No,Fiber optic,Month-to-month,90,0,0.6625407916916036,1,High
+3598,Male,0,Yes,17,Yes,No,DSL,Month-to-month,81,0,0.3468462132312253,1,Medium
+3604,Female,0,No,54,Yes,No,DSL,Month-to-month,115,0,0.2864071431248011,1,Medium
+3605,Female,0,No,5,Yes,Yes,Fiber optic,Month-to-month,81,1,0.6420895088865132,1,High
+3606,Female,0,Yes,14,Yes,Yes,Fiber optic,Month-to-month,20,0,0.0531048786179971,0,Low
+3607,Female,0,Yes,62,Yes,No,DSL,One year,100,1,0.09156082344293735,0,Low
+3611,Female,0,Yes,30,Yes,Yes,DSL,One year,25,0,0.04092645952771754,0,Low
+3620,Male,0,Yes,71,Yes,No,Fiber optic,Month-to-month,90,0,0.0734961847238783,0,Low
+3624,Female,0,No,48,Yes,No,DSL,Month-to-month,25,0,0.041088486223948686,0,Low
+3633,Female,0,No,64,Yes,Yes,Fiber optic,Month-to-month,97,0,0.11160793112776086,0,Low
+3637,Female,0,Yes,48,Yes,Yes,Fiber optic,Month-to-month,100,0,0.23191023127450275,1,Medium
+3638,Female,0,Yes,8,No,No,Fiber optic,Month-to-month,38,0,0.3619514969896083,1,Medium
+3643,Female,0,No,25,Yes,No,DSL,One year,100,1,0.44743234742974397,1,Medium
+3651,Male,0,No,20,No,No,Fiber optic,Month-to-month,55,0,0.32639652638053335,1,Medium
+3653,Female,0,Yes,38,Yes,No,DSL,Two year,20,0,0.02539000693693148,0,Low
+3656,Male,0,Yes,53,Yes,No,DSL,Two year,64,0,0.05303133434965215,0,Low
+3660,Female,0,No,48,Yes,No,DSL,Month-to-month,70,0,0.12045220860280341,0,Low
+3663,Male,0,Yes,45,Yes,Yes,Fiber optic,Month-to-month,96,0,0.2564837776807818,1,Medium
+3664,Female,0,No,56,Yes,No,Fiber optic,Month-to-month,74,1,0.07641983408146102,0,Low
+3666,Male,0,No,2,Yes,Yes,DSL,Month-to-month,71,0,0.6124389381145686,1,High
+3667,Male,1,No,36,Yes,No,Fiber optic,Month-to-month,54,0,0.1818445197876476,1,Low
+3674,Female,0,Yes,14,Yes,No,DSL,Two year,19,0,0.04549733291531075,0,Low
+3675,Male,0,Yes,49,Yes,No,Fiber optic,Month-to-month,98,0,0.20029945653842166,1,Medium
+3681,Male,0,No,19,Yes,No,DSL,Two year,20,0,0.05448376231286937,0,Low
+3696,Female,1,No,19,Yes,No,DSL,Month-to-month,105,0,0.6664037159424455,1,High
+3699,Female,0,No,1,Yes,Yes,DSL,One year,81,1,0.674515428014864,1,High
+3710,Male,0,No,2,Yes,No,DSL,Month-to-month,20,0,0.2379820343943753,1,Medium
+3712,Female,0,Yes,72,Yes,No,DSL,Month-to-month,91,0,0.06934334998384604,0,Low
+3715,Female,0,Yes,15,Yes,Yes,Fiber optic,Two year,20,0,0.03706990354472516,0,Low
+3716,Female,0,No,15,Yes,Yes,DSL,Two year,83,0,0.4004350279830215,1,Medium
+3723,Female,0,No,31,Yes,Yes,Fiber optic,Month-to-month,90,1,0.3362991385882725,1,Medium
+3732,Female,0,Yes,37,Yes,Yes,Fiber optic,One year,75,0,0.14194243097837472,0,Low
+3738,Male,0,No,26,Yes,Yes,Fiber optic,Month-to-month,98,1,0.4900885118719159,1,High
+3745,Female,0,Yes,55,Yes,No,Fiber optic,Month-to-month,75,0,0.06907028102198552,0,Low
+3750,Male,0,No,4,Yes,No,DSL,Two year,61,0,0.5159334778403367,1,High
+3751,Male,0,No,4,Yes,No,DSL,Two year,45,0,0.3760621450290044,1,Medium
+3758,Female,1,No,11,Yes,Yes,Fiber optic,One year,85,1,0.7154608100269583,1,High
+3765,Female,0,No,48,No,Yes,DSL,Two year,45,0,0.091420898045017,0,Low
+3766,Male,0,No,13,No,No,DSL,Two year,54,1,0.35729607452976264,1,Medium
+3770,Male,0,Yes,30,Yes,Yes,Fiber optic,Month-to-month,94,1,0.3652984696796382,1,Medium
+3772,Female,0,No,61,Yes,No,DSL,Two year,94,0,0.10512571572502742,0,Low
+3778,Female,1,No,1,Yes,Yes,DSL,One year,70,1,0.6923900076602582,1,High
+3784,Female,0,No,13,Yes,Yes,Fiber optic,One year,44,0,0.141045134838901,0,Low
+3802,Female,1,No,7,Yes,No,DSL,Month-to-month,51,0,0.5983338793246983,1,High
+3804,Male,0,Yes,49,Yes,No,Fiber optic,Month-to-month,109,0,0.24868164747939056,1,Medium
+3809,Male,0,Yes,32,Yes,Yes,Fiber optic,Two year,20,0,0.025407984259404787,0,Low
+3812,Male,0,No,66,Yes,No,Fiber optic,Month-to-month,106,1,0.15193051352728706,0,Low
+3826,Female,0,No,36,Yes,Yes,Fiber optic,One year,106,0,0.3898511460802154,1,Medium
+3834,Female,0,No,5,Yes,No,DSL,Month-to-month,94,1,0.7628653804818502,1,High
+3838,Female,1,No,66,Yes,No,DSL,Month-to-month,71,0,0.10870764839905389,0,Low
+3840,Female,0,Yes,6,Yes,No,DSL,One year,46,0,0.26830586365619435,1,Medium
+3850,Female,0,No,32,Yes,No,DSL,Month-to-month,19,0,0.05073063672266794,0,Low
+3862,Male,0,Yes,45,Yes,No,DSL,One year,24,0,0.028143523956824967,0,Low
+3863,Male,0,No,15,Yes,No,DSL,Two year,93,1,0.513717736909448,1,High
+3867,Male,0,No,19,Yes,No,DSL,Month-to-month,19,0,0.06944633106876008,0,Low
+3870,Female,0,Yes,2,Yes,Yes,Fiber optic,Month-to-month,72,0,0.5086509307146952,1,High
+3873,Female,0,Yes,22,Yes,No,Fiber optic,Month-to-month,20,0,0.03726330796670246,0,Low
+3876,Female,0,No,20,Yes,Yes,DSL,Two year,19,0,0.05621488896962542,0,Low
+3883,Female,0,No,31,Yes,No,DSL,Month-to-month,104,0,0.46069306792957443,1,Medium
+3885,Male,0,No,67,Yes,Yes,Fiber optic,Month-to-month,110,0,0.1663601979734548,0,Low
+3892,Female,0,No,36,Yes,No,DSL,Month-to-month,90,0,0.32961544917849145,1,Medium
+3895,Female,0,Yes,5,Yes,Yes,Fiber optic,Two year,81,0,0.47968664130716915,1,High
+3898,Female,0,No,1,Yes,Yes,DSL,Month-to-month,70,1,0.6168099391651346,1,High
+3899,Female,0,Yes,31,Yes,No,DSL,Two year,20,1,0.030191925721814044,0,Low
+3900,Male,0,No,3,Yes,Yes,DSL,Two year,43,1,0.3343333382822062,1,Medium
+3904,Male,0,Yes,25,Yes,No,DSL,Two year,25,0,0.04059357552096323,0,Low
+3906,Male,1,No,51,Yes,Yes,DSL,Month-to-month,94,0,0.34601881448399086,1,Medium
+3908,Female,0,No,11,Yes,Yes,DSL,One year,44,1,0.3530756553767591,1,Medium
+3909,Female,0,No,24,Yes,No,DSL,Month-to-month,56,0,0.20814362891125723,1,Medium
+3911,Female,0,No,4,No,No,DSL,One year,24,1,0.447780283275621,1,Medium
+3913,Male,1,No,19,Yes,No,DSL,Two year,88,1,0.5483050941367832,1,High
+3917,Female,0,Yes,49,Yes,No,DSL,Month-to-month,87,0,0.13724349082816586,0,Low
+3918,Male,0,No,5,No,No,Fiber optic,Month-to-month,51,1,0.5886923263376272,1,High
+3919,Male,0,Yes,35,Yes,Yes,Fiber optic,Two year,73,0,0.13509697989652864,0,Low
+3930,Female,0,Yes,4,Yes,Yes,DSL,Two year,81,1,0.5229687380237005,1,High
+3938,Female,0,No,31,Yes,No,Fiber optic,Month-to-month,79,0,0.24334213337401367,1,Medium
+3942,Male,0,No,1,Yes,Yes,Fiber optic,One year,69,1,0.5977989317739439,1,High
+3943,Male,0,Yes,67,Yes,Yes,Fiber optic,Month-to-month,80,1,0.07150138589321163,0,Low
+3947,Male,0,Yes,6,Yes,No,DSL,Two year,25,0,0.12909940224797303,0,Low
+3950,Female,0,Yes,65,Yes,No,DSL,Month-to-month,25,0,0.01959558610496737,0,Low
+3951,Female,0,No,1,Yes,Yes,DSL,Two year,86,1,0.696144275625524,1,High
+3955,Male,0,No,34,Yes,No,DSL,Month-to-month,20,0,0.04808544787607764,0,Low
+3956,Male,0,No,21,Yes,No,DSL,Month-to-month,20,0,0.06620548545587022,0,Low
+3957,Male,0,No,62,Yes,Yes,DSL,One year,69,0,0.0786648356710052,0,Low
+3958,Male,0,No,62,Yes,No,DSL,Two year,20,0,0.01848028930640849,0,Low
+3965,Female,0,No,53,Yes,Yes,Fiber optic,Month-to-month,110,0,0.22850213989948867,1,Medium
+3977,Female,0,Yes,24,No,No,DSL,Month-to-month,58,0,0.2511189340284304,1,Medium
+3980,Female,0,No,72,Yes,No,DSL,Month-to-month,80,0,0.06399943261699187,0,Low
+3986,Male,0,Yes,44,Yes,No,Fiber optic,Month-to-month,26,0,0.028746936578561377,0,Low
+3993,Male,0,No,3,Yes,No,DSL,Month-to-month,78,1,0.6661168176493727,1,High
+3995,Male,0,No,16,Yes,Yes,Fiber optic,Month-to-month,21,0,0.06608742871250227,0,Low
+4005,Male,0,No,1,Yes,No,Fiber optic,Two year,75,0,0.6080012105465612,1,High
+4007,Male,1,No,35,Yes,No,DSL,One year,99,1,0.3931218552773699,1,Medium
+4018,Female,0,No,2,Yes,No,DSL,Month-to-month,70,1,0.6715083639734029,1,High
+4019,Female,0,Yes,14,Yes,No,DSL,Month-to-month,81,0,0.3856967415428811,1,Medium
+4020,Male,0,No,1,No,No,DSL,Month-to-month,25,1,0.4681943962999124,1,High
+4026,Female,0,No,43,Yes,No,Fiber optic,Month-to-month,55,0,0.0775361063278878,0,Low
+4029,Female,0,No,72,Yes,No,DSL,Month-to-month,112,0,0.12546183027511762,0,Low
+4036,Female,0,No,42,Yes,No,Fiber optic,Month-to-month,74,1,0.14665312442217102,0,Low
+4037,Female,0,Yes,5,Yes,Yes,DSL,Two year,49,0,0.26187382519339614,1,Medium
+4040,Male,1,No,32,Yes,Yes,Fiber optic,Two year,85,1,0.3605579625970199,1,Medium
+4043,Female,1,No,6,Yes,Yes,DSL,Two year,84,1,0.7433222924370652,1,High
+4045,Female,0,No,13,Yes,No,DSL,One year,80,0,0.4640058719531092,1,Medium
+4048,Female,1,No,33,No,Yes,DSL,One year,59,0,0.3562705261192016,1,Medium
+4055,Female,0,No,30,Yes,Yes,Fiber optic,Two year,100,1,0.3804357781640762,1,Medium
+4064,Female,0,No,63,Yes,Yes,Fiber optic,Month-to-month,80,0,0.07796026580941563,0,Low
+4067,Male,0,Yes,38,Yes,Yes,Fiber optic,Month-to-month,20,0,0.030114245790396756,0,Low
+4077,Female,0,No,24,No,No,DSL,One year,54,1,0.2764507846464416,1,Medium
+4078,Male,1,No,2,Yes,No,DSL,Month-to-month,49,1,0.5911462250835469,1,High
+4085,Male,0,No,42,Yes,No,DSL,Two year,20,0,0.03048276638398321,0,Low
+4091,Male,0,No,53,Yes,Yes,Fiber optic,Two year,94,1,0.17409835555122322,1,Low
+4094,Female,0,No,50,Yes,No,DSL,Month-to-month,100,0,0.2371608004600038,1,Medium
+4096,Female,0,No,10,No,Yes,Fiber optic,Month-to-month,30,0,0.3421102308107113,1,Medium
+4107,Female,0,No,18,Yes,No,Fiber optic,One year,96,1,0.5046315035809044,1,High
+4117,Female,0,No,42,Yes,No,Fiber optic,Month-to-month,105,1,0.33450014080016327,1,Medium
+4122,Male,0,No,31,Yes,No,DSL,Month-to-month,71,0,0.21912662974048766,1,Medium
+4123,Male,0,Yes,9,No,No,DSL,One year,30,1,0.29040492440805005,1,Medium
+4125,Male,1,No,45,Yes,Yes,Fiber optic,Month-to-month,99,0,0.4104809228381267,1,Medium
+4126,Female,1,No,12,Yes,No,DSL,Month-to-month,79,0,0.7091713502541491,1,High
+4131,Male,0,No,9,Yes,Yes,Fiber optic,Two year,69,0,0.4712751119976783,1,High
+4134,Male,0,No,56,Yes,No,DSL,One year,101,0,0.1938404184091096,1,Medium
+4141,Male,1,No,24,No,Yes,DSL,Two year,34,0,0.21983424671520238,1,Medium
+4150,Female,1,No,1,No,Yes,Fiber optic,One year,25,1,0.5391560208821352,1,High
+4154,Female,0,No,5,Yes,No,DSL,One year,51,1,0.5107371978481295,1,High
+4157,Female,0,No,72,Yes,No,DSL,One year,85,0,0.06588575541850213,0,Low
+4158,Male,0,No,60,Yes,Yes,DSL,Month-to-month,94,1,0.1708643183826621,1,Low
+4176,Female,0,No,46,Yes,No,Fiber optic,Month-to-month,55,0,0.07002355155631364,0,Low
+4184,Female,0,No,3,No,No,DSL,Two year,35,0,0.4889063229572404,1,High
+4187,Female,1,No,49,Yes,No,DSL,One year,91,1,0.2741211039521246,1,Medium
+4188,Female,0,No,34,Yes,No,DSL,Two year,64,0,0.14045946170371484,0,Low
+4192,Female,0,Yes,4,Yes,No,DSL,Month-to-month,74,1,0.573844990215243,1,High
+4193,Male,0,No,59,Yes,No,DSL,Two year,69,0,0.06559823843082611,0,Low
+4198,Male,0,Yes,15,No,No,Fiber optic,Month-to-month,30,0,0.13131001094195263,0,Low
+4202,Female,1,No,6,Yes,Yes,Fiber optic,One year,20,0,0.26961770656869405,1,Medium
+4209,Male,0,No,9,Yes,No,Fiber optic,Month-to-month,94,0,0.7206804479837805,1,High
+4211,Female,0,No,30,Yes,Yes,Fiber optic,Month-to-month,20,1,0.047797057011818085,0,Low
+4220,Female,0,No,1,Yes,No,DSL,Month-to-month,69,1,0.673794881994246,1,High
+4225,Male,0,No,24,Yes,Yes,Fiber optic,Month-to-month,96,1,0.4995351365892273,1,High
+4228,Female,0,No,1,Yes,Yes,DSL,Month-to-month,19,1,0.2231802725348723,1,Medium
+4232,Male,1,No,1,Yes,No,DSL,Month-to-month,79,1,0.7390611072860609,1,High
+4242,Female,0,No,11,Yes,Yes,Fiber optic,Month-to-month,59,0,0.38007913308445157,1,Medium
+4247,Female,0,Yes,3,No,Yes,DSL,Two year,31,1,0.3023646691710246,1,Medium
+4250,Female,0,Yes,71,Yes,No,Fiber optic,Month-to-month,115,0,0.09807541243440053,0,Low
+4251,Female,1,No,57,Yes,No,DSL,One year,70,0,0.13698765247081376,0,Low
+4264,Female,1,No,5,Yes,No,Fiber optic,Month-to-month,81,1,0.7606801943294886,1,High
+4273,Male,0,Yes,56,Yes,Yes,DSL,Month-to-month,24,0,0.025379413908328416,0,Low
+4280,Female,1,No,27,Yes,No,DSL,Month-to-month,101,1,0.5766897783454882,1,High
+4282,Female,0,No,64,Yes,No,Fiber optic,Month-to-month,25,0,0.020051313412727107,0,Low
+4284,Female,0,No,2,Yes,Yes,DSL,Month-to-month,80,1,0.6654993783234212,1,High
+4290,Female,0,Yes,72,Yes,No,Fiber optic,Month-to-month,83,0,0.04681619447133014,0,Low
+4298,Female,0,No,41,Yes,Yes,Fiber optic,Month-to-month,99,0,0.31525609458287235,1,Medium
+4303,Male,0,No,29,Yes,Yes,Fiber optic,Month-to-month,85,0,0.3605920686430668,1,Medium
+4310,Male,0,Yes,1,No,Yes,Fiber optic,Two year,34,0,0.3311775645986463,1,Medium
+4315,Male,0,No,25,Yes,No,Fiber optic,Month-to-month,70,0,0.2268886274109796,1,Medium
+4318,Male,0,No,10,Yes,Yes,Fiber optic,Two year,20,0,0.10077754351031797,0,Low
+4324,Male,1,No,69,No,Yes,Fiber optic,Month-to-month,57,0,0.11910234085397653,0,Low
+4332,Male,0,No,61,Yes,No,Fiber optic,Month-to-month,25,0,0.024485705829424234,0,Low
+4340,Male,0,No,45,Yes,Yes,DSL,Month-to-month,108,0,0.38240395666800825,1,Medium
+4341,Female,1,No,68,Yes,No,Fiber optic,One year,100,1,0.1570648267361848,0,Low
+4343,Male,0,Yes,59,No,No,Fiber optic,Two year,35,0,0.032010025745251455,0,Low
+4347,Male,1,No,29,Yes,No,DSL,Month-to-month,52,0,0.2599781640234078,1,Medium
+4350,Male,0,No,34,No,Yes,DSL,Two year,25,0,0.08819840853409888,0,Low
+4354,Male,0,No,5,Yes,Yes,DSL,Two year,56,0,0.4254027621285883,1,Medium
+4359,Female,0,Yes,11,Yes,Yes,DSL,One year,25,0,0.11984970392039722,0,Low
+4367,Female,0,No,24,Yes,No,Fiber optic,One year,80,0,0.312875013010121,1,Medium
+4373,Female,0,Yes,15,Yes,Yes,Fiber optic,Month-to-month,20,0,0.05189932588635481,0,Low
+4374,Female,0,No,2,Yes,No,DSL,One year,46,0,0.49728935868519136,1,High
+4375,Female,0,Yes,45,Yes,Yes,DSL,Two year,105,0,0.23018687703063997,1,Medium
+4376,Female,0,Yes,4,Yes,Yes,DSL,Two year,84,1,0.5484993795593416,1,High
+4391,Female,0,No,7,Yes,No,DSL,One year,70,0,0.6258804647135096,1,High
+4399,Female,0,Yes,72,Yes,Yes,Fiber optic,Month-to-month,23,0,0.014633872969486544,0,Low
+4400,Male,1,No,12,Yes,Yes,Fiber optic,Month-to-month,101,1,0.7908578772694117,1,High
+4406,Female,0,No,40,Yes,No,Fiber optic,Month-to-month,20,0,0.032588755873359805,0,Low
+4408,Female,0,No,28,No,No,DSL,Month-to-month,30,0,0.15679683273866993,0,Low
+4411,Female,0,Yes,24,Yes,No,DSL,One year,78,0,0.20301940312037461,1,Medium
+4416,Female,0,No,3,Yes,No,Fiber optic,Month-to-month,76,0,0.6532291428639024,1,High
+4417,Female,1,No,1,Yes,Yes,Fiber optic,Month-to-month,50,1,0.530255652344291,1,High
+4421,Male,0,No,15,Yes,Yes,Fiber optic,Two year,19,0,0.04683430835559621,0,Low
+4425,Male,0,No,35,Yes,Yes,Fiber optic,Month-to-month,21,0,0.04247541665004182,0,Low
+4426,Male,0,No,2,Yes,No,DSL,Month-to-month,47,0,0.46848503839169525,1,High
+4429,Male,0,No,3,No,Yes,Fiber optic,Two year,35,1,0.42120717549895303,1,Medium
+4430,Female,0,Yes,24,Yes,Yes,Fiber optic,Month-to-month,20,0,0.041623140286558745,0,Low
+4434,Male,0,Yes,67,Yes,Yes,Fiber optic,Month-to-month,54,0,0.037333747874519825,0,Low
+4438,Male,0,No,53,Yes,No,Fiber optic,Month-to-month,74,0,0.10832638409911582,0,Low
+4439,Male,1,No,2,Yes,Yes,Fiber optic,Month-to-month,87,1,0.777735698168135,1,High
+4440,Female,0,No,5,Yes,No,DSL,Two year,76,1,0.633758118261783,1,High
+4451,Male,0,Yes,23,Yes,Yes,Fiber optic,Two year,48,1,0.08225308123904067,0,Low
+4457,Female,1,No,11,Yes,Yes,DSL,One year,100,1,0.7590094903024956,1,High
+4458,Female,0,No,48,Yes,No,DSL,Month-to-month,75,0,0.1394695559878046,0,Low
+4465,Female,0,Yes,68,Yes,Yes,Fiber optic,Month-to-month,84,0,0.05908586349441517,0,Low
+4467,Female,0,No,6,Yes,No,Fiber optic,Month-to-month,84,1,0.6875355469203511,1,High
+4469,Male,1,No,43,Yes,No,DSL,Month-to-month,94,0,0.3863226387355591,1,Medium
+4475,Male,0,No,51,Yes,Yes,Fiber optic,Month-to-month,83,0,0.16159520102031932,0,Low
+4482,Female,0,Yes,70,No,No,Fiber optic,Month-to-month,58,0,0.047326440766914224,0,Low
+4489,Female,0,Yes,36,Yes,No,DSL,Month-to-month,20,0,0.03763197080069883,0,Low
+4493,Male,0,No,24,Yes,No,DSL,Month-to-month,58,0,0.20888661982310755,1,Medium
+4498,Female,0,No,7,Yes,Yes,Fiber optic,Month-to-month,80,1,0.616494027391098,1,High
+4502,Female,0,No,3,Yes,Yes,DSL,Month-to-month,20,1,0.21504730695758104,1,Medium
+4503,Female,0,Yes,72,Yes,Yes,Fiber optic,Month-to-month,67,0,0.036479656176136264,0,Low
+4517,Female,0,No,2,No,Yes,Fiber optic,Two year,24,0,0.32328882319531194,1,Medium
+4521,Male,0,Yes,4,Yes,Yes,Fiber optic,Month-to-month,51,1,0.3194806027987474,1,Medium
+4523,Male,0,No,60,Yes,No,DSL,Two year,101,0,0.15594354668360413,0,Low
+4527,Male,1,No,13,Yes,No,DSL,Two year,107,1,0.6863299744463731,1,High
+4534,Female,1,No,32,Yes,No,DSL,Month-to-month,55,0,0.2660802280144087,1,Medium
+4538,Female,0,No,1,Yes,Yes,DSL,Month-to-month,71,1,0.6224829153403693,1,High
+4545,Female,0,Yes,27,Yes,No,Fiber optic,Month-to-month,21,0,0.035927853186150625,0,Low
+4546,Male,0,Yes,68,Yes,Yes,Fiber optic,Month-to-month,101,0,0.10499356325119975,0,Low
+4555,Female,0,No,3,Yes,No,Fiber optic,Month-to-month,76,1,0.6532291428639024,1,High
+4557,Male,0,Yes,66,No,Yes,Fiber optic,Two year,51,0,0.04157115901378192,0,Low
+4560,Male,0,Yes,60,Yes,No,DSL,One year,24,0,0.01814348668279953,0,Low
+4563,Male,0,Yes,72,Yes,No,Fiber optic,Month-to-month,90,0,0.07096167572203678,0,Low
+4573,Female,0,No,12,Yes,Yes,DSL,Two year,80,0,0.562719832598123,1,High
+4581,Female,0,No,41,Yes,No,Fiber optic,Month-to-month,21,0,0.032765440835274884,0,Low
+4582,Male,0,No,65,Yes,Yes,DSL,Month-to-month,105,0,0.17755890622884252,1,Low
+4584,Male,1,No,23,Yes,No,DSL,Two year,106,1,0.6133282988009792,1,High
+4592,Female,0,No,70,Yes,Yes,Fiber optic,Month-to-month,65,1,0.04706694022594388,0,Low
+4594,Female,0,No,61,Yes,No,DSL,Month-to-month,103,0,0.16082387164956652,0,Low
+4601,Female,0,Yes,72,Yes,No,DSL,One year,99,0,0.06251368125696814,0,Low
+4606,Female,0,No,16,Yes,No,DSL,One year,54,1,0.2239969914498856,1,Medium
+4609,Female,0,No,1,Yes,No,Fiber optic,Month-to-month,79,1,0.6929617176714288,1,High
+4612,Male,0,Yes,64,Yes,No,DSL,Two year,73,0,0.04826646958749709,0,Low
+4620,Female,0,No,3,Yes,Yes,Fiber optic,Two year,92,1,0.7066594942848307,1,High
+4630,Female,1,No,65,No,No,Fiber optic,Month-to-month,54,0,0.11185925268547549,0,Low
+4632,Male,0,No,71,Yes,No,Fiber optic,Month-to-month,109,1,0.13323442454421536,0,Low
+4644,Male,0,No,26,Yes,No,DSL,Month-to-month,90,1,0.40835124360342734,1,Medium
+4645,Male,0,Yes,2,Yes,Yes,Fiber optic,One year,20,0,0.11757331952866527,0,Low
+4647,Female,0,No,52,Yes,No,DSL,Month-to-month,81,0,0.1268998372378978,0,Low
+4652,Male,0,No,69,No,No,DSL,Month-to-month,36,0,0.05115995624345352,0,Low
+4659,Female,0,No,28,Yes,No,DSL,One year,90,0,0.35800315239932723,1,Medium
+4681,Female,0,No,36,Yes,No,DSL,Month-to-month,88,1,0.31420661786318016,1,Medium
+4682,Male,0,No,72,Yes,No,DSL,Month-to-month,25,0,0.02265259754810267,0,Low
+4686,Female,0,Yes,39,Yes,No,DSL,One year,100,0,0.22005059341039288,1,Medium
+4687,Male,0,Yes,60,Yes,Yes,DSL,Two year,95,0,0.10106512436970051,0,Low
+4698,Female,0,No,66,Yes,No,Fiber optic,Month-to-month,103,0,0.11696934866109442,0,Low
+4706,Male,1,No,8,Yes,No,DSL,One year,101,1,0.7556962333184204,1,High
+4710,Male,0,Yes,58,No,No,DSL,One year,50,0,0.0625395070924118,0,Low
+4711,Male,0,Yes,59,Yes,Yes,Fiber optic,Two year,87,0,0.08403384579129947,0,Low
+4727,Female,0,No,4,No,Yes,Fiber optic,Month-to-month,29,0,0.39213649646426596,1,Medium
+4739,Female,0,No,17,Yes,No,DSL,Month-to-month,19,0,0.08107397648461363,0,Low
+4740,Male,0,No,48,Yes,No,Fiber optic,One year,95,0,0.18661621354418187,1,Medium
+4741,Male,0,No,19,Yes,Yes,Fiber optic,One year,20,0,0.05286287924585844,0,Low
+4747,Male,1,No,16,Yes,No,DSL,Month-to-month,92,0,0.606505681975896,1,High
+4749,Male,0,No,72,Yes,No,DSL,Month-to-month,105,0,0.13677232027174457,0,Low
+4757,Female,0,No,12,Yes,Yes,DSL,Two year,44,0,0.26897935226338543,1,Medium
+4758,Male,0,Yes,25,Yes,Yes,Fiber optic,Month-to-month,19,0,0.039543320297784665,0,Low
+4763,Male,0,No,2,Yes,No,DSL,Two year,73,1,0.6271418471191383,1,High
+4773,Male,1,No,61,Yes,No,DSL,Month-to-month,86,0,0.19917849369718663,1,Medium
+4776,Male,0,No,4,Yes,No,DSL,Two year,80,0,0.6515594027074189,1,High
+4780,Male,1,No,27,No,Yes,Fiber optic,Month-to-month,36,1,0.28431902240752965,1,Medium
+4785,Female,0,Yes,3,Yes,No,Fiber optic,Month-to-month,59,0,0.4153142472548323,1,Medium
+4791,Male,0,No,61,Yes,Yes,DSL,Month-to-month,75,0,0.10102877823515773,0,Low
+4799,Male,0,Yes,32,Yes,No,Fiber optic,Month-to-month,70,1,0.15182697905470366,0,Low
+4804,Male,0,Yes,1,Yes,No,DSL,Month-to-month,21,0,0.18279349000835896,1,Low
+4805,Female,0,Yes,62,Yes,No,DSL,Month-to-month,101,0,0.12070444413455238,0,Low
+4818,Male,0,No,61,Yes,No,DSL,Month-to-month,81,0,0.11421776833018134,0,Low
+4820,Female,1,No,72,Yes,No,DSL,Two year,115,0,0.16581422634380608,0,Low
+4828,Female,0,No,25,Yes,Yes,DSL,Two year,100,1,0.4445897207726328,1,Medium
+4830,Male,0,No,42,Yes,No,DSL,Month-to-month,20,0,0.040546523694832005,0,Low
+4834,Male,0,No,44,Yes,No,DSL,Two year,60,0,0.08658785598980107,0,Low
+4835,Male,0,Yes,45,Yes,No,Fiber optic,Month-to-month,95,0,0.2158743875740575,1,Medium
+4837,Male,0,No,71,Yes,Yes,DSL,Two year,91,0,0.09254557699759851,0,Low
+4838,Female,0,No,18,Yes,No,DSL,Month-to-month,96,0,0.5606245015109089,1,High
+4870,Female,0,Yes,62,Yes,Yes,Fiber optic,Month-to-month,111,0,0.1314675133208425,0,Low
+4879,Male,0,No,2,Yes,No,DSL,One year,54,0,0.53831683474817,1,High
+4880,Male,1,No,49,Yes,No,DSL,One year,88,0,0.2518076602833936,1,Medium
+4887,Female,0,Yes,59,Yes,No,DSL,Month-to-month,21,0,0.02021124887698493,0,Low
+4914,Female,0,No,5,Yes,Yes,Fiber optic,Two year,20,0,0.12621718636850887,0,Low
+4926,Male,0,No,41,Yes,Yes,Fiber optic,One year,89,0,0.2515725390266739,1,Medium
+4930,Male,0,No,30,Yes,No,Fiber optic,Month-to-month,56,0,0.12835522641011476,0,Low
+4934,Female,0,No,70,Yes,No,DSL,Two year,110,0,0.10671091423984375,0,Low
+4935,Male,0,No,52,Yes,No,Fiber optic,One year,61,0,0.07183510534435544,0,Low
+4938,Male,0,Yes,55,Yes,No,DSL,Month-to-month,19,0,0.0224647146337497,0,Low
+4939,Female,1,No,5,Yes,No,DSL,Two year,76,1,0.736175601287162,1,High
+4950,Male,0,Yes,1,Yes,No,DSL,One year,50,0,0.33172996832500207,1,Medium
+4954,Male,0,No,29,No,No,DSL,Two year,34,0,0.12052624840627912,0,Low
+4958,Male,0,Yes,67,Yes,Yes,Fiber optic,Month-to-month,105,0,0.11606414851848486,0,Low
+4961,Male,0,No,34,Yes,Yes,Fiber optic,Month-to-month,57,0,0.14215827692722974,0,Low
+4963,Female,1,No,4,Yes,Yes,Fiber optic,Month-to-month,83,0,0.7586771552942797,1,High
+4966,Male,0,Yes,46,Yes,Yes,Fiber optic,Month-to-month,25,0,0.02956245336247833,0,Low
+4968,Male,0,No,40,Yes,Yes,Fiber optic,Two year,103,0,0.31958644983500134,1,Medium
+4977,Male,0,Yes,38,Yes,No,DSL,Month-to-month,74,0,0.1564125468830265,0,Low
+4979,Male,0,No,69,Yes,No,DSL,Two year,20,0,0.01578127650000717,0,Low
+4982,Male,0,Yes,1,Yes,Yes,DSL,Two year,20,1,0.13287696746352815,0,Low
+4988,Male,0,Yes,27,Yes,Yes,DSL,Two year,20,0,0.033764693593847254,0,Low
+4991,Male,0,Yes,12,Yes,No,DSL,Month-to-month,19,0,0.11660367676663691,0,Low
+4992,Male,0,Yes,49,Yes,No,DSL,Month-to-month,101,1,0.2285457486239312,1,Medium
+5001,Male,1,Yes,72,Yes,No,DSL,Month-to-month,116,0,0.18220195185542234,1,Low
+5005,Male,0,Yes,47,Yes,Yes,Fiber optic,Month-to-month,21,0,0.026024291364717997,0,Low
+5007,Female,0,No,3,Yes,No,DSL,Month-to-month,20,1,0.2280841291664976,1,Medium
+5008,Female,1,No,1,Yes,No,DSL,Two year,71,0,0.7378603498402893,1,High
+5011,Male,0,No,12,Yes,Yes,Fiber optic,Month-to-month,20,0,0.11143771041384003,0,Low
+5013,Male,0,No,30,Yes,No,DSL,One year,70,0,0.1973691768341023,1,Medium
+5024,Male,0,No,10,Yes,Yes,Fiber optic,One year,95,0,0.713376292342192,1,High
+5026,Male,1,No,1,Yes,Yes,Fiber optic,Month-to-month,46,0,0.526744597145567,1,High
+5030,Male,0,No,1,No,Yes,Fiber optic,Two year,24,0,0.3460332228492853,1,Medium
+5033,Female,0,Yes,20,Yes,No,DSL,Two year,20,0,0.03886238406705464,0,Low
+5042,Female,0,No,50,Yes,No,DSL,One year,80,0,0.12621655382784314,0,Low
+5048,Female,0,No,47,Yes,Yes,DSL,Month-to-month,104,0,0.32597239055582766,1,Medium
+5052,Male,0,No,31,Yes,Yes,Fiber optic,Month-to-month,94,0,0.40762730387855123,1,Medium
+5054,Female,0,No,61,Yes,Yes,Fiber optic,One year,104,0,0.13854199324686559,0,Low
+5058,Female,1,No,2,Yes,No,Fiber optic,Month-to-month,70,1,0.7228841894503342,1,High
+5062,Male,0,Yes,70,Yes,No,DSL,Month-to-month,65,0,0.05182029949474232,0,Low
+5071,Male,0,No,3,Yes,Yes,Fiber optic,Month-to-month,80,0,0.6889477365068863,1,High
+5075,Male,0,No,72,No,No,DSL,One year,66,0,0.07929967939745548,0,Low
+5077,Male,0,No,11,Yes,Yes,Fiber optic,Month-to-month,80,1,0.6227869945407192,1,High
+5079,Male,0,No,31,Yes,Yes,Fiber optic,Month-to-month,81,0,0.3126587182436182,1,Medium
+5086,Female,1,No,65,Yes,Yes,Fiber optic,One year,109,0,0.18360299784269243,1,Low
+5095,Female,0,No,11,Yes,Yes,DSL,Month-to-month,45,0,0.3242065404186149,1,Medium
+5102,Female,0,No,63,Yes,No,DSL,Month-to-month,108,1,0.16658731380687625,0,Low
+5106,Female,0,No,71,Yes,No,DSL,Month-to-month,85,0,0.07285241915145037,0,Low
+5110,Male,0,Yes,72,Yes,Yes,Fiber optic,One year,105,0,0.07569223643283894,0,Low
+5113,Female,0,No,46,No,Yes,Fiber optic,Two year,46,0,0.08627682684179004,0,Low
+5129,Male,1,No,7,Yes,No,Fiber optic,Month-to-month,90,1,0.7763954647112165,1,High
+5141,Female,0,No,8,Yes,No,DSL,One year,101,1,0.7577497641809039,1,High
+5154,Female,0,Yes,59,Yes,Yes,Fiber optic,Month-to-month,76,0,0.06593469696514657,0,Low
+5162,Female,0,No,9,Yes,Yes,Fiber optic,Two year,20,0,0.1094517183294718,0,Low
+5164,Male,0,No,7,Yes,Yes,Fiber optic,Two year,24,0,0.12800300915011203,0,Low
+5178,Male,0,No,13,Yes,No,DSL,Two year,75,1,0.38237590839046925,1,Medium
+5188,Female,1,No,60,Yes,Yes,DSL,One year,89,0,0.18571793997007527,1,Medium
+5189,Female,0,No,22,Yes,No,DSL,Month-to-month,26,0,0.0827339589416378,0,Low
+5193,Male,1,No,2,Yes,Yes,Fiber optic,Month-to-month,19,0,0.25963469797579486,1,Medium
+5204,Male,0,Yes,72,Yes,No,Fiber optic,Month-to-month,91,0,0.0725043791030076,0,Low
+5205,Male,0,Yes,13,Yes,Yes,Fiber optic,Month-to-month,50,0,0.1629767647401956,0,Low
+5216,Male,0,No,3,Yes,Yes,Fiber optic,Two year,84,0,0.6908397903248952,1,High
+5222,Male,0,No,1,Yes,Yes,Fiber optic,One year,20,1,0.17557356735305085,1,Low
+5223,Female,0,No,52,Yes,No,Fiber optic,Month-to-month,80,0,0.10475129722668151,0,Low
+5225,Female,0,No,58,Yes,Yes,DSL,Month-to-month,94,0,0.16833473142331065,0,Low
+5234,Female,0,No,57,Yes,Yes,Fiber optic,Two year,113,1,0.18904140554877732,1,Medium
+5235,Female,0,No,12,Yes,Yes,Fiber optic,Month-to-month,51,0,0.2976880787780362,1,Medium
+5241,Female,1,No,13,Yes,No,DSL,One year,55,0,0.396767323903867,1,Medium
+5244,Female,0,No,15,Yes,Yes,Fiber optic,Month-to-month,88,1,0.4312085539679167,1,Medium
+5245,Female,0,No,1,Yes,No,Fiber optic,One year,70,1,0.6310384612041755,1,High
+5251,Male,0,No,15,Yes,Yes,DSL,Two year,20,0,0.06384751145749192,0,Low
+5254,Male,0,Yes,34,Yes,Yes,Fiber optic,Two year,79,0,0.1656337973095338,0,Low
+5257,Female,0,Yes,57,Yes,No,Fiber optic,Two year,53,0,0.028481714036604603,0,Low
+5263,Male,1,No,9,Yes,No,DSL,Month-to-month,99,1,0.7675390489680054,1,High
+5266,Female,0,No,1,Yes,No,DSL,Month-to-month,100,1,0.8007090534740656,1,High
+5282,Female,0,No,11,Yes,Yes,Fiber optic,Month-to-month,54,0,0.3330595260115654,1,Medium
+5287,Male,1,No,7,Yes,No,Fiber optic,Month-to-month,96,1,0.7982732285707853,1,High
+5291,Female,1,No,72,Yes,Yes,Fiber optic,Month-to-month,112,0,0.1714778868778227,1,Low
+5295,Male,0,Yes,69,Yes,No,DSL,One year,21,0,0.01375492259158146,0,Low
+5300,Male,0,No,43,Yes,Yes,Fiber optic,Month-to-month,91,0,0.28263578636396464,1,Medium
+5307,Female,0,Yes,14,Yes,No,DSL,Month-to-month,59,0,0.21324044944900125,1,Medium
+5308,Female,1,No,72,Yes,No,Fiber optic,Month-to-month,110,0,0.17627619875849618,1,Low
+5322,Male,0,Yes,1,Yes,Yes,Fiber optic,Month-to-month,89,1,0.6599143633765641,1,High
+5326,Female,0,Yes,49,Yes,No,Fiber optic,Month-to-month,20,0,0.02036127797265115,0,Low
+5329,Male,0,No,1,Yes,Yes,DSL,One year,21,1,0.25051304850603673,1,Medium
+5341,Male,1,No,46,No,No,Fiber optic,Month-to-month,60,1,0.2501096015785889,1,Medium
+5343,Female,0,No,63,Yes,No,DSL,Month-to-month,110,0,0.17488304132743437,1,Low
+5345,Female,0,No,48,No,Yes,DSL,Two year,45,1,0.091420898045017,0,Low
+5351,Female,0,No,3,Yes,Yes,DSL,Two year,20,0,0.18551388237764108,1,Medium
+5354,Female,0,Yes,28,Yes,No,DSL,Month-to-month,90,1,0.3490145279570856,1,Medium
+5356,Male,0,No,50,No,No,DSL,Two year,35,0,0.06221779926974349,0,Low
+5367,Male,0,No,43,No,No,DSL,Month-to-month,44,0,0.12840659066914492,0,Low
+5368,Male,0,No,57,No,Yes,DSL,Two year,58,0,0.09923472912777548,0,Low
+5377,Male,0,Yes,72,Yes,Yes,DSL,One year,114,0,0.10493022437413564,0,Low
+5380,Male,0,No,6,Yes,No,DSL,Two year,59,0,0.47367264592727754,1,High
+5411,Male,0,No,27,Yes,Yes,Fiber optic,Month-to-month,50,0,0.13275675867304276,0,Low
+5413,Male,0,No,21,Yes,Yes,DSL,Two year,55,0,0.1641024678564514,0,Low
+5416,Female,0,No,18,No,No,Fiber optic,One year,40,0,0.19991006611705467,1,Medium
+5417,Male,0,No,3,Yes,Yes,Fiber optic,Two year,70,0,0.5577500312342366,1,High
+5419,Male,0,No,4,Yes,Yes,Fiber optic,Month-to-month,75,1,0.6421064811131657,1,High
+5426,Male,0,No,25,Yes,No,DSL,Two year,21,0,0.051810559271190826,0,Low
+5432,Male,0,No,68,Yes,No,DSL,Month-to-month,100,0,0.14617318475359584,0,Low
+5434,Female,0,Yes,3,No,No,Fiber optic,Month-to-month,30,1,0.34207569106166263,1,Medium
+5454,Male,0,Yes,62,Yes,No,DSL,Month-to-month,106,0,0.16144988337915253,0,Low
+5455,Male,0,No,1,No,No,Fiber optic,Month-to-month,24,1,0.4245773476370814,1,Medium
+5457,Male,0,Yes,28,Yes,No,Fiber optic,Month-to-month,85,0,0.2635059744372398,1,Medium
+5459,Female,1,No,24,No,No,DSL,One year,41,1,0.3214313171639125,1,Medium
+5470,Male,0,No,7,Yes,Yes,Fiber optic,Month-to-month,85,1,0.6975956121563792,1,High
+5471,Female,0,Yes,54,Yes,No,DSL,Month-to-month,20,0,0.022018027282577356,0,Low
+5472,Female,0,Yes,31,Yes,No,DSL,One year,104,1,0.3008224507766792,1,Medium
+5474,Male,1,No,65,Yes,No,Fiber optic,One year,71,0,0.10153603474579065,0,Low
+5476,Female,0,No,7,Yes,No,Fiber optic,One year,19,0,0.15911222744383832,0,Low
+5477,Female,1,No,44,Yes,No,DSL,Two year,85,0,0.2932037592275902,1,Medium
+5478,Male,1,No,7,Yes,No,Fiber optic,Month-to-month,89,0,0.7722727955603913,1,High
+5479,Male,0,No,12,Yes,No,DSL,Two year,25,0,0.16332705484408103,0,Low
+5498,Male,0,Yes,70,Yes,No,DSL,One year,106,0,0.0935146776922159,0,Low
+5502,Male,0,Yes,71,Yes,Yes,DSL,Two year,114,0,0.09593599347079441,0,Low
+5510,Female,0,No,3,Yes,No,DSL,Two year,95,0,0.7588000196989086,1,High
+5515,Male,0,No,52,No,No,DSL,Two year,30,0,0.05255603587712338,0,Low
+5527,Female,0,Yes,33,Yes,Yes,Fiber optic,Two year,79,0,0.16579944952211137,0,Low
+5541,Female,0,No,72,No,No,DSL,Month-to-month,54,1,0.05923129444988967,0,Low
+5542,Male,0,No,23,Yes,No,DSL,Month-to-month,81,1,0.403115491254809,1,Medium
+5543,Male,1,No,11,Yes,No,DSL,Two year,20,1,0.2509388555398046,1,Medium
+5551,Male,0,No,69,Yes,Yes,Fiber optic,One year,24,0,0.019064794967425486,0,Low
+5568,Female,0,No,46,Yes,No,Fiber optic,Month-to-month,94,0,0.2303350900594622,1,Medium
+5574,Male,0,No,46,Yes,No,DSL,Month-to-month,109,0,0.3447194286005131,1,Medium
+5584,Male,1,No,17,Yes,Yes,Fiber optic,Month-to-month,45,1,0.205971414752543,1,Medium
+5588,Female,0,No,29,No,No,DSL,Month-to-month,31,0,0.15646626650942566,0,Low
+5591,Male,0,No,58,Yes,Yes,Fiber optic,Two year,50,0,0.04055269411138101,0,Low
+5596,Male,1,No,51,Yes,No,DSL,Month-to-month,94,0,0.3225767646264426,1,Medium
+5600,Female,1,No,31,No,Yes,Fiber optic,Two year,50,0,0.24902329581315016,1,Medium
+5606,Male,0,No,72,Yes,Yes,DSL,Two year,101,0,0.1082246185240977,0,Low
+5608,Female,0,No,1,Yes,Yes,Fiber optic,Month-to-month,80,1,0.6652901008808999,1,High
+5609,Female,0,No,1,Yes,Yes,DSL,Two year,26,0,0.23574894002377325,1,Medium
+5611,Male,1,No,33,Yes,Yes,DSL,One year,101,0,0.4571947989027573,1,Medium
+5625,Male,0,No,51,Yes,Yes,Fiber optic,Month-to-month,96,0,0.2237095666967892,1,Medium
+5627,Male,0,No,71,Yes,Yes,Fiber optic,One year,110,0,0.1253449226962574,0,Low
+5634,Female,0,No,1,Yes,Yes,DSL,Month-to-month,55,1,0.5028714121156929,1,High
+5636,Male,1,No,72,Yes,No,DSL,Month-to-month,114,0,0.21049370885852306,1,Medium
+5639,Female,0,No,60,No,Yes,DSL,Two year,50,0,0.06776155861514595,0,Low
+5642,Female,0,No,7,Yes,No,Fiber optic,Month-to-month,81,1,0.6572946173914015,1,High
+5652,Male,0,No,8,No,Yes,Fiber optic,Month-to-month,29,0,0.3586541565723267,1,Medium
+5669,Female,0,Yes,8,Yes,No,DSL,Month-to-month,55,0,0.38123309042264375,1,Medium
+5680,Male,0,No,46,Yes,Yes,Fiber optic,One year,94,1,0.24178589454900043,1,Medium
+5686,Male,0,No,69,Yes,No,DSL,Month-to-month,20,0,0.02193259697482584,0,Low
+5692,Female,0,Yes,48,Yes,Yes,Fiber optic,Two year,105,0,0.18331752343393035,1,Low
+5696,Male,0,No,22,Yes,No,DSL,One year,20,0,0.06097987871209847,0,Low
+5713,Male,0,No,26,Yes,No,DSL,Month-to-month,76,0,0.30088438297591136,1,Medium
+5723,Male,0,No,69,No,No,DSL,Month-to-month,61,0,0.08248551008613668,0,Low
+5724,Male,0,No,60,Yes,No,DSL,Month-to-month,117,0,0.26393241400615375,1,Medium
+5726,Male,0,No,3,Yes,Yes,DSL,Month-to-month,45,1,0.3913636980991768,1,Medium
+5728,Male,0,No,2,Yes,No,DSL,Two year,20,0,0.20514332717829953,1,Medium
+5731,Female,0,Yes,41,Yes,No,DSL,Month-to-month,94,0,0.2610269992418202,1,Medium
+5733,Female,0,No,65,Yes,Yes,Fiber optic,One year,85,0,0.07548851744990463,0,Low
+5739,Female,0,Yes,10,Yes,No,DSL,Month-to-month,100,1,0.6816944409091708,1,High
+5746,Female,0,No,8,Yes,No,DSL,Month-to-month,100,1,0.7675031957887781,1,High
+5760,Male,0,No,70,Yes,No,DSL,Two year,110,1,0.1255563767699124,0,Low
+5761,Female,0,No,72,Yes,Yes,Fiber optic,Month-to-month,97,0,0.08388764754969001,0,Low
+5763,Male,0,No,23,Yes,No,Fiber optic,Month-to-month,104,1,0.5666793160504571,1,High
+5770,Male,0,Yes,4,Yes,No,DSL,Two year,61,1,0.3889718974632374,1,Medium
+5772,Female,1,No,42,Yes,No,DSL,One year,105,1,0.40101035791308276,1,Medium
+5804,Male,0,No,17,Yes,Yes,Fiber optic,Month-to-month,96,0,0.55857662324074,1,High
+5806,Female,0,No,72,Yes,Yes,Fiber optic,One year,101,0,0.08318671909380622,0,Low
+5820,Female,0,No,22,Yes,Yes,Fiber optic,Month-to-month,49,1,0.12755453722201104,0,Low
+5822,Male,0,No,56,No,No,DSL,Two year,54,0,0.08269861854804879,0,Low
+5825,Male,0,No,4,Yes,No,DSL,Month-to-month,90,0,0.7195023808433815,1,High
+5827,Male,0,No,2,Yes,No,DSL,One year,70,1,0.6248025001128122,1,High
+5828,Male,1,No,64,Yes,No,Fiber optic,Month-to-month,102,0,0.23825147686087914,1,Medium
+5837,Female,0,No,49,Yes,Yes,Fiber optic,Two year,52,0,0.05543149686862045,0,Low
+5841,Female,1,No,72,Yes,No,DSL,One year,97,0,0.1348697509873736,0,Low
+5846,Female,0,Yes,33,Yes,No,DSL,Month-to-month,104,1,0.3799959119350855,1,Medium
+5854,Female,0,No,60,No,No,Fiber optic,Two year,54,0,0.05586158136654695,0,Low
+5862,Male,0,Yes,49,Yes,Yes,DSL,Two year,90,0,0.1283563307649087,0,Low
+5866,Male,1,No,32,Yes,No,DSL,Month-to-month,80,1,0.41816590544923615,1,Medium
+5875,Female,0,Yes,62,Yes,Yes,Fiber optic,Month-to-month,20,0,0.017297349773881702,0,Low
+5876,Male,0,Yes,72,Yes,No,DSL,Month-to-month,111,0,0.11967076586841456,0,Low
+5885,Male,1,No,71,Yes,Yes,Fiber optic,One year,96,0,0.14233889537986913,0,Low
+5889,Male,1,No,71,Yes,Yes,Fiber optic,One year,71,0,0.0921554272526177,0,Low
+5895,Male,0,No,38,Yes,No,DSL,Month-to-month,20,0,0.04426129536704882,0,Low
+5902,Female,0,No,67,Yes,No,DSL,Month-to-month,20,0,0.02224328968424483,0,Low
+5906,Male,0,No,1,Yes,No,Fiber optic,Month-to-month,19,0,0.18554147146274413,1,Medium
+5912,Male,0,Yes,57,Yes,No,Fiber optic,Month-to-month,60,0,0.053230569398441056,0,Low
+5918,Female,1,No,7,Yes,No,DSL,Month-to-month,85,1,0.7599580109931382,1,High
+5921,Male,0,No,42,Yes,No,DSL,Two year,99,0,0.2537690953422665,1,Medium
+5930,Female,0,Yes,15,Yes,No,Fiber optic,Month-to-month,20,0,0.045389811835576166,0,Low
+5932,Female,0,No,6,Yes,No,Fiber optic,One year,90,0,0.704205621782152,1,High
+5933,Male,1,No,69,No,Yes,Fiber optic,Month-to-month,30,0,0.07379571827315669,0,Low
+5949,Female,0,No,37,Yes,Yes,Fiber optic,Two year,72,0,0.13970880955587195,0,Low
+5950,Male,0,No,1,Yes,No,DSL,Month-to-month,19,0,0.23941239154743588,1,Medium
+5954,Male,0,No,4,Yes,Yes,DSL,One year,50,1,0.45689246262489375,1,Medium
+5957,Male,0,No,50,Yes,Yes,Fiber optic,Month-to-month,90,0,0.20176605870291184,1,Medium
+5959,Male,0,No,10,Yes,No,Fiber optic,Month-to-month,75,0,0.5622821497475802,1,High
+5961,Female,0,Yes,20,Yes,No,DSL,One year,26,0,0.048341645977087594,0,Low
+5965,Male,1,No,54,Yes,No,DSL,Two year,90,0,0.2092772650666219,1,Medium
+5974,Male,0,No,3,Yes,No,Fiber optic,Month-to-month,21,0,0.1858417447534834,1,Medium
+5978,Male,0,Yes,37,Yes,No,DSL,Month-to-month,61,0,0.11452914954711248,0,Low
+5982,Male,0,No,47,Yes,No,Fiber optic,Month-to-month,20,0,0.028020708983237597,0,Low
+5983,Female,0,No,26,Yes,Yes,Fiber optic,Month-to-month,75,1,0.26103207419145485,1,Medium
+5991,Male,0,No,67,Yes,Yes,Fiber optic,Month-to-month,118,1,0.18907096478664218,1,Medium
+5998,Female,0,No,43,Yes,Yes,Fiber optic,Two year,94,0,0.21633881987278872,1,Medium
+6010,Female,0,Yes,1,Yes,No,DSL,Two year,19,0,0.1366235528995766,0,Low
+6014,Female,0,No,42,Yes,No,DSL,One year,84,1,0.1972863882616601,1,Medium
+6019,Male,1,Yes,71,Yes,No,DSL,One year,73,0,0.07049159251705177,0,Low
+6020,Male,0,No,10,Yes,No,DSL,Month-to-month,46,0,0.3780405778337492,1,Medium
+6028,Male,0,Yes,38,Yes,No,DSL,Month-to-month,95,0,0.2579735828962437,1,Medium
+6030,Male,0,No,1,No,No,DSL,Month-to-month,35,1,0.5449444735025357,1,High
+6033,Female,0,Yes,68,Yes,No,DSL,Two year,104,0,0.06815888279247763,0,Low
+6043,Female,0,No,22,Yes,Yes,Fiber optic,One year,69,1,0.23644748627079978,1,Medium
+6045,Female,0,No,1,No,No,DSL,Month-to-month,36,1,0.5648573919479903,1,High
+6058,Female,0,Yes,14,Yes,No,DSL,Month-to-month,86,0,0.4247991603645945,1,Medium
+6061,Male,0,Yes,29,Yes,No,DSL,One year,89,1,0.2152412397569042,1,Medium
+6062,Male,0,No,54,Yes,Yes,Fiber optic,One year,90,0,0.1580791098971697,0,Low
+6066,Female,0,Yes,45,No,No,DSL,Two year,51,0,0.07465973276260505,0,Low
+6067,Male,0,No,70,Yes,Yes,DSL,Two year,76,0,0.06528255103939991,0,Low
+6072,Female,0,No,12,Yes,No,DSL,Month-to-month,100,1,0.7427523778021158,1,High
+6073,Male,0,Yes,1,Yes,No,Fiber optic,Month-to-month,20,0,0.14281187099976708,0,Low
+6076,Male,0,No,1,Yes,No,Fiber optic,Month-to-month,20,1,0.1920810268279076,1,Medium
+6078,Female,0,Yes,43,Yes,No,Fiber optic,One year,50,0,0.05038298078468842,0,Low
+6081,Male,0,No,10,Yes,Yes,Fiber optic,Month-to-month,70,1,0.5382388083118878,1,High
+6092,Female,0,No,1,Yes,Yes,Fiber optic,Month-to-month,76,0,0.6345665590031825,1,High
+6094,Female,0,No,15,Yes,Yes,Fiber optic,Month-to-month,59,0,0.20609028069971894,1,Medium
+6099,Female,0,No,53,Yes,No,DSL,Two year,19,0,0.023486036471280353,0,Low
+6101,Male,0,Yes,52,Yes,Yes,Fiber optic,Month-to-month,21,0,0.02355859469073616,0,Low
+6102,Female,0,No,43,Yes,No,DSL,Month-to-month,79,0,0.19068791583701103,1,Medium
+6104,Female,0,No,2,Yes,Yes,Fiber optic,Two year,81,1,0.6320329299004551,1,High
+6120,Female,0,Yes,61,No,No,DSL,Two year,51,0,0.04171036400101349,0,Low
+6132,Female,0,No,12,Yes,No,DSL,One year,62,1,0.5211621769150535,1,High
+6133,Male,0,No,42,Yes,Yes,Fiber optic,Month-to-month,95,1,0.3136190647584088,1,Medium
+6143,Female,0,Yes,71,Yes,Yes,Fiber optic,One year,91,0,0.05027397997399286,0,Low
+6149,Male,0,Yes,1,Yes,Yes,DSL,Two year,20,0,0.13287696746352815,0,Low
+6163,Female,0,Yes,5,Yes,No,DSL,Two year,99,1,0.6733615634954441,1,High
+6167,Male,0,Yes,47,Yes,Yes,Fiber optic,One year,20,0,0.02053659792304468,0,Low
+6169,Male,0,No,8,No,No,DSL,One year,25,0,0.42411048054437406,1,Medium
+6175,Female,0,No,1,Yes,No,Fiber optic,Month-to-month,21,0,0.19085444373416224,1,Medium
+6181,Male,0,Yes,1,Yes,No,DSL,Month-to-month,70,0,0.549258516211034,1,High
+6183,Female,0,Yes,47,Yes,No,DSL,Two year,21,0,0.02129235825756813,0,Low
+6199,Male,0,Yes,12,Yes,Yes,Fiber optic,Month-to-month,26,0,0.11106487604817007,0,Low
+6205,Female,0,Yes,3,Yes,No,Fiber optic,Month-to-month,55,1,0.3777826229813995,1,Medium
+6207,Female,0,Yes,41,Yes,Yes,DSL,One year,19,0,0.027213143390880466,0,Low
+6211,Male,0,Yes,12,Yes,Yes,Fiber optic,Month-to-month,54,1,0.2753356517800935,1,Medium
+6213,Female,0,Yes,68,Yes,No,DSL,One year,78,0,0.04841289100110784,0,Low
+6216,Male,0,Yes,1,Yes,No,Fiber optic,Month-to-month,49,1,0.34750116348822174,1,Medium
+6220,Female,0,No,70,Yes,Yes,Fiber optic,Two year,86,0,0.06276095694354401,0,Low
+6231,Female,0,Yes,16,Yes,No,Fiber optic,Month-to-month,80,0,0.33546799522697784,1,Medium
+6233,Male,0,Yes,16,Yes,No,DSL,One year,20,0,0.047466945923069694,0,Low
+6236,Male,0,No,25,Yes,No,DSL,Month-to-month,79,0,0.334471001750432,1,Medium
+6237,Female,0,No,14,Yes,No,Fiber optic,Month-to-month,71,1,0.35259695171347305,1,Medium
+6239,Female,0,No,42,Yes,Yes,Fiber optic,Month-to-month,99,0,0.3057689017081819,1,Medium
+6243,Female,0,No,15,Yes,No,DSL,Month-to-month,102,0,0.6161178036567301,1,High
+6247,Female,0,Yes,10,Yes,Yes,Fiber optic,Month-to-month,20,0,0.09081586344073282,0,Low
+6267,Female,0,No,47,Yes,No,DSL,Month-to-month,65,0,0.10826312973300121,0,Low
+6270,Male,1,No,36,Yes,No,DSL,One year,84,1,0.3120104190965459,1,Medium
+6271,Female,1,No,14,Yes,No,DSL,One year,79,1,0.5716937638002603,1,High
+6274,Male,0,No,23,Yes,No,Fiber optic,One year,20,0,0.0443215021532078,0,Low
+6279,Male,0,No,31,No,No,DSL,One year,50,0,0.20855164883369737,1,Medium
+6283,Female,0,No,15,Yes,Yes,Fiber optic,Month-to-month,105,1,0.5696384811974674,1,High
+6284,Male,0,No,16,Yes,No,DSL,Month-to-month,81,0,0.48251352212425913,1,High
+6286,Female,0,Yes,71,Yes,No,DSL,Month-to-month,90,0,0.07008424586289572,0,Low
+6292,Male,0,Yes,4,Yes,No,DSL,One year,45,0,0.26395789881751075,1,Medium
+6295,Female,0,Yes,2,Yes,No,DSL,Month-to-month,52,0,0.4173975870625816,1,Medium
+6308,Male,1,No,63,Yes,No,DSL,One year,84,0,0.14992778131582749,0,Low
+6314,Female,0,No,72,Yes,Yes,DSL,One year,117,0,0.13343927679495304,0,Low
+6324,Male,0,No,58,Yes,No,DSL,Month-to-month,86,0,0.14501947740172663,0,Low
+6325,Male,1,No,34,Yes,No,DSL,Month-to-month,76,0,0.3686461770502724,1,Medium
+6337,Female,1,No,56,Yes,Yes,Fiber optic,Month-to-month,112,1,0.30928066489763023,1,Medium
+6340,Male,0,Yes,68,Yes,No,Fiber optic,Month-to-month,86,0,0.074603243502243,0,Low
+6344,Male,0,No,72,Yes,Yes,Fiber optic,Month-to-month,24,0,0.019853477420513726,0,Low
+6346,Male,0,No,66,Yes,Yes,Fiber optic,Month-to-month,95,0,0.12574961406541196,0,Low
+6348,Male,0,No,3,Yes,No,DSL,Two year,61,0,0.528886726503364,1,High
+6355,Male,0,No,72,Yes,No,Fiber optic,One year,26,0,0.0175302555301719,0,Low
+6359,Female,0,No,26,Yes,Yes,DSL,Month-to-month,70,0,0.2628628653785045,1,Medium
+6361,Female,0,No,15,No,No,DSL,One year,39,0,0.2635713099376528,1,Medium
+6371,Male,0,Yes,65,Yes,No,DSL,One year,75,1,0.05953615109941445,0,Low
+6377,Female,0,Yes,32,Yes,No,DSL,Two year,86,0,0.19091077921049593,1,Medium
+6386,Male,0,No,25,Yes,No,DSL,Two year,20,0,0.05037370252635593,0,Low
+6389,Male,0,No,72,Yes,Yes,Fiber optic,One year,114,0,0.128434299840667,0,Low
+6390,Female,0,Yes,43,Yes,No,DSL,Month-to-month,99,0,0.26980310632292187,1,Medium
+6395,Female,1,No,64,No,No,Fiber optic,Two year,44,0,0.06531009030487624,0,Low
+6408,Female,0,No,17,Yes,Yes,Fiber optic,Two year,80,0,0.31412686137201407,1,Medium
+6417,Female,0,No,17,Yes,Yes,Fiber optic,Month-to-month,80,0,0.34349254392724515,1,Medium
+6421,Male,0,No,3,Yes,Yes,Fiber optic,Two year,45,0,0.2957868482203157,1,Medium
+6431,Male,1,No,12,No,No,Fiber optic,Month-to-month,29,0,0.48084451001509665,1,High
+6433,Female,0,Yes,12,Yes,Yes,Fiber optic,Month-to-month,78,1,0.45753326199763783,1,Medium
+6447,Male,0,Yes,66,No,No,DSL,Two year,57,0,0.045757619994664385,0,Low
+6448,Female,0,No,53,Yes,No,DSL,One year,19,0,0.026631490110232293,0,Low
+6451,Male,0,No,1,Yes,No,DSL,Month-to-month,19,1,0.23941239154743588,1,Medium
+6457,Female,0,No,14,Yes,No,DSL,Month-to-month,50,0,0.24391163894344614,1,Medium
+6458,Male,0,Yes,21,Yes,No,Fiber optic,Month-to-month,80,0,0.2945356572172622,1,Medium
+6463,Male,0,No,13,Yes,No,DSL,Month-to-month,73,0,0.4382655482176792,1,Medium
+6475,Female,0,Yes,69,Yes,Yes,Fiber optic,One year,93,0,0.05575618737867185,0,Low
+6479,Male,0,No,37,Yes,No,Fiber optic,Month-to-month,20,0,0.03421705369624368,0,Low
+6482,Female,0,No,68,Yes,No,DSL,Month-to-month,92,0,0.09470881642541917,0,Low
+6490,Male,0,No,59,Yes,Yes,DSL,Two year,111,0,0.21346829831793468,1,Medium
+6492,Female,1,No,26,Yes,No,DSL,Month-to-month,86,0,0.527186895107481,1,High
+6503,Male,0,No,10,Yes,Yes,DSL,Two year,20,0,0.14801016651124588,0,Low
+6517,Male,1,Yes,47,Yes,No,Fiber optic,Month-to-month,85,0,0.21142261506544027,1,Medium
+6519,Female,0,No,48,Yes,No,Fiber optic,Two year,24,0,0.023954234672964602,0,Low
+6522,Female,0,Yes,65,Yes,No,Fiber optic,Month-to-month,104,0,0.09809019728790667,0,Low
+6524,Female,0,Yes,38,Yes,Yes,Fiber optic,Month-to-month,54,0,0.08867032567417062,0,Low
+6525,Female,0,No,1,Yes,Yes,DSL,Two year,45,1,0.38492415792479556,1,Medium
+6526,Male,0,Yes,2,Yes,No,Fiber optic,Month-to-month,20,0,0.13720028865372408,0,Low
+6531,Male,0,Yes,4,Yes,Yes,Fiber optic,Month-to-month,49,1,0.3020290608864309,1,Medium
+6539,Female,0,No,66,Yes,No,DSL,Two year,92,0,0.08207149247453603,0,Low
+6557,Female,0,No,48,Yes,Yes,Fiber optic,Month-to-month,107,1,0.2943834293213845,1,Medium
+6567,Female,0,No,2,Yes,Yes,Fiber optic,Two year,86,1,0.6723786228503953,1,High
+6574,Male,0,No,23,Yes,No,DSL,Two year,91,1,0.4026225654308744,1,Medium
+6583,Male,0,Yes,59,Yes,No,Fiber optic,Month-to-month,100,0,0.14013738392001354,0,Low
+6585,Female,0,No,3,Yes,No,Fiber optic,Month-to-month,95,1,0.770061842926652,1,High
+6586,Female,1,No,71,Yes,Yes,DSL,Two year,99,0,0.14656393815520327,0,Low
+6587,Male,0,No,57,Yes,No,DSL,Month-to-month,21,0,0.0298949247222198,0,Low
+6592,Female,0,Yes,18,Yes,Yes,Fiber optic,Month-to-month,25,0,0.0561880767817391,0,Low
+6603,Female,0,No,63,Yes,No,DSL,Month-to-month,108,0,0.16658731380687625,0,Low
+6605,Male,0,No,6,Yes,No,DSL,Month-to-month,85,1,0.6834673659256391,1,High
+6617,Male,0,No,26,Yes,Yes,Fiber optic,Month-to-month,80,1,0.34537591860474576,1,Medium
+6630,Female,0,Yes,1,Yes,No,Fiber optic,Month-to-month,44,1,0.29933751263553704,1,Medium
+6633,Female,0,No,18,Yes,No,DSL,Month-to-month,89,0,0.5199168057882818,1,High
+6641,Female,0,Yes,58,Yes,No,Fiber optic,One year,24,0,0.015994362092072445,0,Low
+6645,Female,0,Yes,35,Yes,No,DSL,Month-to-month,107,0,0.37693390999649323,1,Medium
+6652,Female,0,Yes,32,Yes,No,DSL,Month-to-month,91,1,0.3207830741895754,1,Medium
+6653,Female,0,No,35,Yes,No,DSL,Two year,85,1,0.24411535573871948,1,Medium
+6655,Female,0,No,45,Yes,Yes,Fiber optic,Month-to-month,74,0,0.15487741976898373,0,Low
+6657,Male,0,No,3,Yes,No,DSL,Month-to-month,70,0,0.623042264379203,1,High
+6660,Female,1,No,36,Yes,No,DSL,Two year,75,0,0.30022629638975734,1,Medium
+6663,Male,0,Yes,72,Yes,Yes,Fiber optic,Month-to-month,104,0,0.09560419010312188,0,Low
+6667,Female,0,No,52,No,Yes,Fiber optic,Month-to-month,59,0,0.12259891481486489,0,Low
+6668,Male,1,No,1,Yes,No,DSL,One year,44,0,0.5715728450996045,1,High
+6676,Male,0,No,45,Yes,Yes,Fiber optic,One year,85,0,0.20469475265739845,1,Medium
+6677,Male,0,No,41,Yes,Yes,DSL,Two year,105,1,0.34416439248258585,1,Medium
+6679,Male,1,Yes,22,No,No,DSL,Month-to-month,40,1,0.2201179615065401,1,Medium
+6682,Male,0,No,63,Yes,No,DSL,Month-to-month,19,0,0.024636541883840384,0,Low
+6683,Male,0,No,7,Yes,No,DSL,Month-to-month,19,0,0.19098631804166533,1,Medium
+6691,Male,1,No,45,Yes,No,Fiber optic,Month-to-month,75,0,0.24101896835477307,1,Medium
+6698,Male,0,No,17,Yes,No,Fiber optic,Month-to-month,91,0,0.5127088765855555,1,High
+6706,Male,0,Yes,0,Yes,Yes,Fiber optic,Month-to-month,26,0,0.1684289532876302,0,Low
+6709,Male,0,Yes,69,Yes,No,DSL,Month-to-month,20,0,0.0168575581221885,0,Low
+6712,Male,0,No,12,Yes,Yes,Fiber optic,Month-to-month,96,1,0.7299037824275691,1,High
+6713,Male,0,Yes,19,Yes,No,Fiber optic,Month-to-month,20,0,0.041894396098704025,0,Low
+6720,Female,1,No,58,Yes,Yes,Fiber optic,One year,100,0,0.21585417464380788,1,Medium
+6723,Male,1,No,27,Yes,Yes,Fiber optic,Month-to-month,71,0,0.37855891870392977,1,Medium
+6726,Female,0,No,21,Yes,No,DSL,Two year,21,0,0.057449541024860995,0,Low
+6730,Female,0,Yes,16,Yes,Yes,Fiber optic,Month-to-month,80,0,0.3143860117113884,1,Medium
+6731,Female,0,Yes,49,Yes,No,Fiber optic,Month-to-month,108,1,0.2029918636462953,1,Medium
+6732,Male,1,No,64,Yes,Yes,Fiber optic,Month-to-month,102,0,0.23943011496584976,1,Medium
+6733,Female,0,No,2,Yes,No,Fiber optic,Month-to-month,45,0,0.372798972112174,1,Medium
+6739,Male,1,No,12,Yes,Yes,Fiber optic,Month-to-month,99,1,0.7838722986748431,1,High
