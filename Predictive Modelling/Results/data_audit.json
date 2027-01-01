@@ -1,0 +1,18 @@
+{
+  "source_file": "team_customer_data.csv",
+  "source_sha256": "143673d12550b358f028ff13e0894cab6df59271728b912b2fe71bc325456ca1",
+  "raw_rows": 7043,
+  "exact_duplicate_rows_removed": 302,
+  "clean_rows": 6741,
+  "missing_raw_cells": 0,
+  "unique_input_profiles": 6641,
+  "conflicting_profiles": 100,
+  "churners": 1791,
+  "churn_rate": 0.2656875834445928,
+  "fit_rows": 4314,
+  "validation_rows": 1079,
+  "test_rows": 1348,
+  "cross_partition_shared_profiles": 0,
+  "split_seed": 42,
+  "inner_split_seed": 43
+}

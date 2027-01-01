@@ -1,0 +1,199 @@
+{
+  "audit": {
+    "source_file": "team_customer_data.csv",
+    "source_sha256": "143673d12550b358f028ff13e0894cab6df59271728b912b2fe71bc325456ca1",
+    "raw_rows": 7043,
+    "exact_duplicate_rows_removed": 302,
+    "clean_rows": 6741,
+    "missing_raw_cells": 0,
+    "unique_input_profiles": 6641,
+    "conflicting_profiles": 100,
+    "churners": 1791,
+    "churn_rate": 0.2656875834445928,
+    "fit_rows": 4314,
+    "validation_rows": 1079,
+    "test_rows": 1348,
+    "cross_partition_shared_profiles": 0,
+    "split_seed": 42,
+    "inner_split_seed": 43
+  },
+  "architecture": {
+    "input_units": 21,
+    "feature_names": [
+      "tenure",
+      "MonthlyCharges",
+      "estimated_total_charges",
+      "gender_Female",
+      "gender_Male",
+      "Dependents_No",
+      "Dependents_Yes",
+      "PhoneService_No",
+      "PhoneService_Yes",
+      "MultipleLines_No",
+      "MultipleLines_Yes",
+      "InternetService_DSL",
+      "InternetService_Fiber optic",
+      "Contract_Month-to-month",
+      "Contract_One year",
+      "Contract_Two year",
+      "tenure_group_0-12 months",
+      "tenure_group_13-24 months",
+      "tenure_group_25-48 months",
+      "tenure_group_49+ months",
+      "SeniorCitizen"
+    ],
+    "hidden_layers": [
+      32,
+      16
+    ],
+    "hidden_activation": "ReLU",
+    "output_units": 1,
+    "output_activation": "logistic sigmoid",
+    "ensemble_members": 3,
+    "seeds": [
+      7,
+      42,
+      123
+    ],
+    "parameters_per_network": 1249,
+    "optimiser": "Adam",
+    "learning_rate": 0.001,
+    "batch_size": 128,
+    "loss": "binary cross-entropy",
+    "alpha": 0.01,
+    "numeric_scaling": "standard",
+    "early_stopping": "external group-disjoint validation log loss; min delta 0.0001; patience 18; best weights restored",
+    "member_training": [
+      {
+        "seed": 7,
+        "best_epoch": 8,
+        "epochs_run": 26,
+        "best_validation_log_loss": 0.46559726372416527
+      },
+      {
+        "seed": 42,
+        "best_epoch": 10,
+        "epochs_run": 28,
+        "best_validation_log_loss": 0.46662176689703005
+      },
+      {
+        "seed": 123,
+        "best_epoch": 6,
+        "epochs_run": 24,
+        "best_validation_log_loss": 0.46852483099384157
+      }
+    ],
+    "cutoff": 0.16999999999999998,
+    "risk_boundaries": [
+      0.18451235937407884,
+      0.4676062548955781
+    ]
+  },
+  "validation_selected": {
+    "cutoff": 0.16999999999999998,
+    "accuracy": 0.6635773864689527,
+    "balanced_accuracy": 0.7275102945834653,
+    "precision": 0.43356643356643354,
+    "recall": 0.8641114982578397,
+    "f1": 0.5774155995343423,
+    "roc_auc": 0.7969547390279099,
+    "average_precision": 0.5853103942733859,
+    "log_loss": 0.46422703599293413,
+    "brier": 0.15339225914751897,
+    "flagged": 572,
+    "tn": 468,
+    "fp": 324,
+    "fn": 39,
+    "tp": 248
+  },
+  "test_selected": {
+    "cutoff": 0.16999999999999998,
+    "accuracy": 0.6624629080118695,
+    "balanced_accuracy": 0.7354297161559731,
+    "precision": 0.4340136054421769,
+    "recall": 0.8910614525139665,
+    "f1": 0.5837145471180238,
+    "roc_auc": 0.832179335251961,
+    "average_precision": 0.6406419186200883,
+    "log_loss": 0.4328260331553297,
+    "brier": 0.140686540380569,
+    "flagged": 735,
+    "tn": 574,
+    "fp": 416,
+    "fn": 39,
+    "tp": 319
+  },
+  "test_default": {
+    "cutoff": 0.5,
+    "accuracy": 0.7900593471810089,
+    "balanced_accuracy": 0.6858839794593985,
+    "precision": 0.6459143968871596,
+    "recall": 0.46368715083798884,
+    "f1": 0.5398373983739837,
+    "roc_auc": 0.832179335251961,
+    "average_precision": 0.6406419186200883,
+    "log_loss": 0.4328260331553297,
+    "brier": 0.140686540380569,
+    "flagged": 257,
+    "tn": 899,
+    "fp": 91,
+    "fn": 192,
+    "tp": 166
+  },
+  "test_intervals": {
+    "roc_auc": [
+      0.8098908768398262,
+      0.8539051823830177
+    ],
+    "average_precision": [
+      0.5921022899732323,
+      0.6880690038590577
+    ],
+    "recall": [
+      0.8575396825396826,
+      0.9222940145446717
+    ],
+    "precision": [
+      0.39837838593629915,
+      0.46892221829807795
+    ],
+    "f1": [
+      0.549090624651208,
+      0.6171899053757262
+    ],
+    "accuracy": [
+      0.6385169512496907,
+      0.6862581181403787
+    ]
+  },
+  "development_cv": {
+    "roc_auc": {
+      "mean": 0.8101412568707469,
+      "sd": 0.011331009575851436
+    },
+    "average_precision": {
+      "mean": 0.5988572316880296,
+      "sd": 0.017812101022433982
+    },
+    "f1": {
+      "mean": 0.5860765425114087,
+      "sd": 0.02549202943065301
+    },
+    "recall": {
+      "mean": 0.6713579103823006,
+      "sd": 0.08723067264810927
+    }
+  },
+  "kmeans_k": 4,
+  "versions": {
+    "python": "3.12.16",
+    "sklearn": "1.8.0",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  },
+  "verification": {
+    "model_reload_predictions_equal": true,
+    "shared_profiles_between_splits": 0
+  },
+  "runtime_seconds": 46.95734691619873
+}

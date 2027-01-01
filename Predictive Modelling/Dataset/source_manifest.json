@@ -1,0 +1,9 @@
+{
+  "repository": "https://github.com/Sangit-Malla/Telecom-Churn-Analysis",
+  "commit": "a392d675ce9af29121b8233ce75ba6306a274876",
+  "retrieved_on": "2026-12-09",
+  "source_path": "Clustering_Analysis/Visualisation and Labelling of Clusters/customer_segments.csv",
+  "source_sha256": "dec7f67f8fda9d72c29597d9126d13c6895149d28aa691a7aebf3779cfe97230",
+  "extraction": "Kept the nine original predictors and Churn. Excluded Stage 2 Cluster and Segment columns. No data values reconstructed or invented.",
+  "source_rows": 7043
+}

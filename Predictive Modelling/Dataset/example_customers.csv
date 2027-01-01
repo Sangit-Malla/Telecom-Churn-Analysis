@@ -1,0 +1,7 @@
+gender,SeniorCitizen,Dependents,tenure,PhoneService,MultipleLines,InternetService,Contract,MonthlyCharges
+Female,1,No,68,Yes,Yes,Fiber optic,Month-to-month,90
+Male,0,No,70,Yes,Yes,Fiber optic,Month-to-month,104
+Male,0,Yes,34,Yes,No,DSL,Two year,84
+Female,0,No,51,Yes,Yes,DSL,Two year,107
+Female,0,Yes,51,Yes,No,DSL,Month-to-month,70
+Female,0,Yes,69,Yes,Yes,Fiber optic,Month-to-month,104
